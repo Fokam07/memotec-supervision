@@ -1,0 +1,1156 @@
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+
+[2J
+Password: 
+Password: 
+MUX_DLA_950e: invalid command name "0-9"
+    while executing
+"0-9"
+    invoked from within
+"expect {
+    -re "(.*)(\x1B\[[0-9;]*[a-zA-Z]|MUX_DLA_950e:|#|>|%|\\\$)" {
+        set response $expect_out(1,string)
+        regsub -all {\x1B\[[0-9;]..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 61)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+
+[2J
+Password: 
+Password: 
+MUX_DLA_950e: invalid command name "0-9"
+    while executing
+"0-9"
+    invoked from within
+"expect {
+    -re "(.*)(\x1B\[[0-9;]*[a-zA-Z]|MUX_DLA_950e:|#|>|%|\\\$)" {
+        set response $expect_out(1,string)
+        regsub -all {\x1B\[[0-9;]..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 61)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp5 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp5 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp5 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp5 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp5 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp5 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+
+[2J
+Password: 
+Password: 
+MUX_DLA_950e: invalid command name "0-9"
+    while executing
+"0-9"
+    invoked from within
+"expect {
+    -re "(.*)(\x1B\[[0-9;]*[a-zA-Z]|MUX_DLA_950e:|#|>|%|\\\$)" {
+        set response $expect_out(1,string)
+        regsub -all {\x1B\[[0-9;]..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 61)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+
+[2J
+Password: 
+Password: 
+MUX_DLA_950e: invalid command name "0-9"
+    while executing
+"0-9"
+    invoked from within
+"expect {
+    -re "(.*)(\x1B\[[0-9;]*[a-zA-Z]|MUX_DLA_950e:|#|>|%|\\\$)" {
+        set response $expect_out(1,string)
+        regsub -all {\x1B\[[0-9;]..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 61)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+
+[2J
+Password: 
+Password: 
+MUX_DLA_950e: invalid command name "0-9"
+    while executing
+"0-9"
+    invoked from within
+"expect {
+    -re "(.*)(\x1B\[[0-9;]*[a-zA-Z]|MUX_DLA_950e:|#|>|%|\\\$)" {
+        set response $expect_out(1,string)
+        regsub -all {\x1B\[[0-9;]..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 61)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+
+[2J
+Password: 
+Password: 
+MUX_DLA_950e: invalid command name "0-9"
+    while executing
+"0-9"
+    invoked from within
+"expect {
+    -re "(.*)(\x1B\[[0-9;]*[a-zA-Z]|MUX_DLA_950e:|#|>|%|\\\$)" {
+        set response $expect_out(1,string)
+        regsub -all {\x1B\[[0-9;]..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 61)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+
+[2J
+Password: 
+Password: 
+MUX_DLA_950e: invalid command name "0-9"
+    while executing
+"0-9"
+    invoked from within
+"expect {
+    -re "(.*)(\x1B\[[0-9;]*[a-zA-Z]|MUX_DLA_950e:|#|>|%|\\\$)" {
+        set response $expect_out(1,string)
+        regsub -all {\x1B\[[0-9;]..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 61)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+
+[2J
+Password: 
+Password: 
+MUX_DLA_950e: vchnlstat
+   [1.1]   sl = 1   chnl = 1   rmtsl = 0   rmtchnl = 0   state = 1
+   dspchnl = 1   lnkestreqtime = 0   lnkestcnftime = 0
+   cnctreqtime = 0   cnctcnftime = 0   discnctreqtime = 0
+   discnctcnftime = 0   discnctcause = 0   callingnb =    callingsubadd = 
+   validpin =    route =    callednb =    calledsubadd = 
+   callorigin = 0   totcncttime = 0   nbincalls = 0   nbincallscnct = 0
+   nboutcalls = 0   nboutcallscnct = 0   clrcmd = 1
+
+
+MUX_DLA_950e: exit
+
+Invalid identifier.
+
+MUX_DLA_950e: spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+
+[2J
+Password: 
+Password: 
+MUX_DLA_950e: vchnlstat
+   [1.1]   sl = 1   chnl = 1   rmtsl = 0   rmtchnl = 0   state = 1
+   dspchnl = 1   lnkestreqtime = 0   lnkestcnftime = 0
+   cnctreqtime = 0   cnctcnftime = 0   discnctreqtime = 0
+   discnctcnftime = 0   discnctcause = 0   callingnb =    callingsubadd = 
+   validpin =    route =    callednb =    calledsubadd = 
+   callorigin = 0   totcncttime = 0   nbincalls = 0   nbincallscnct = 0
+   nboutcalls = 0   nboutcallscnct = 0   clrcmd = 1
+
+
+MUX_DLA_950e: exit
+
+Invalid identifier.
+
+MUX_DLA_950e: spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp5 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp5 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp5 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp5 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp5 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp5 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp5 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+
+[2J
+Password: 
+Password: 
+MUX_DLA_950e: vchnlstat
+   [1.1]   sl = 1   chnl = 1   rmtsl = 0   rmtchnl = 0   state = 1
+   dspchnl = 1   lnkestreqtime = 0   lnkestcnftime = 0
+   cnctreqtime = 0   cnctcnftime = 0   discnctreqtime = 0
+   discnctcnftime = 0   discnctcause = 0   callingnb =    callingsubadd = 
+   validpin =    route =    callednb =    calledsubadd = 
+   callorigin = 0   totcncttime = 0   nbincalls = 0   nbincallscnct = 0
+   nboutcalls = 0   nboutcallscnct = 0   clrcmd = 1
+
+
+MUX_DLA_950e: exit
+
+Invalid identifier.
+
+MUX_DLA_950e: spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+
+[2J
+Password: 
+Password: 
+MUX_DLA_950e: vchnlstat
+   [1.1]   sl = 1   chnl = 1   rmtsl = 0   rmtchnl = 0   state = 1
+   dspchnl = 1   lnkestreqtime = 0   lnkestcnftime = 0
+   cnctreqtime = 0   cnctcnftime = 0   discnctreqtime = 0
+   discnctcnftime = 0   discnctcause = 0   callingnb =    callingsubadd = 
+   validpin =    route =    callednb =    calledsubadd = 
+   callorigin = 0   totcncttime = 0   nbincalls = 0   nbincallscnct = 0
+   nboutcalls = 0   nboutcallscnct = 0   clrcmd = 1
+
+
+MUX_DLA_950e: exit
+
+Invalid identifier.
+
+MUX_DLA_950e: spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: Connection refused
+expect: spawn id exp4 not open
+    while executing
+"expect {
+    -re "MUX_DLA_950e:|#|>|%|\\\$" { }
+    timeout {
+        puts stderr "ERROR: Prompt not found"
+        exit 1
+    }
+}"
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 49)

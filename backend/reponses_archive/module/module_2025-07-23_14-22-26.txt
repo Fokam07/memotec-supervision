@@ -1,0 +1,8 @@
+ module
+   [0]   alias = MUX_DLA_950e   sysram = 13240   dataram = 14262
+   uptimetick = 390281755   rsttmout = 0
+   swrev = 5.1 (XP50511J)  May  4 2007  13:43:46  Diab4.2b   mibrev = 3
+   configid = CXT(520n)06/09/2024 08:43:57 - NEW CONFIG MEMOTECH AFISNET
+   approval = 0   timeout = 0
+
+

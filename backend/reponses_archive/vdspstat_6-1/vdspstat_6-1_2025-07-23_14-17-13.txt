@@ -1,0 +1,4 @@
+ vdspstat:6-1
+                           ^
+                Syntax error
+

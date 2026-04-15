@@ -1,0 +1,29 @@
+ sysinfo
+
+Motherboard:CX950e Access Switch, Rev:4, ECO:1, Id:30273003
+Bootcode Revision: Feb 21 2003  13:08:39  XP04.0 (Build:2)
+Bootcode Checksum:0x9B9A46
+CPU Name:MPC745, Version:00083203, Frequency:333MHz
+System memory:64 MB,  FLASH memory:4 MB
+Code:3446/3456 KB,  Binary Config:35.5/512 KB,  PMD:(0.0)/128 KB
+Fallback Script:(0.0)/64 KB,  Custom Script+Database:(12.5+9.4)/64 KB
+Watch Dog Jumper:Absent
+Cache Mode:Enabled
+Data Buffers are: Not Cached
+Application Version: 5.1 (XP50511J)  May  4 2007  13:43:46  Diab4.2b
+Application Checksum:0x186459A9, Size:03529305
+Application Features: G.729/V110/8DIM/DVPZ
+SEM is not present
+
+CPU - Checksum,   Number
+
+Slot # : I/O Card Type                                 (ID) : Rev
+  1    : MULTI-V.24                                    ( 4) :  1.0
+  2    : MULTI-V.24                                    ( 4) :  1.0
+  3    : C54 Dual Analog Voice                         (13) :  2.0
+  4    : C54 Dual Analog Voice                         (13) :  2.0
+  5    : C54 Dual Analog Voice                         (13) :  2.0
+  6    : C54 Dual Analog Voice                         (13) :  2.0
+  7    : C54 Dual Analog Voice                         (13) :  2.0
+  8    : C54 Dual Analog Voice                         (13) :  2.0
+

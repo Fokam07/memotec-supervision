@@ -1,0 +1,11 @@
+ vchnlstat
+   [1.1]   sl = 1   chnl = 1   rmtsl = 0   rmtchnl = 0   state = 1
+   dspchnl = 1   lnkestreqtime = 0   lnkestcnftime = 0
+   cnctreqtime = 0   cnctcnftime = 0   discnctreqtime = 0
+   discnctcnftime = 0   discnctcause = 0   callingnb =    callingsubadd = 
+   validpin =    route =    callednb =    calledsubadd = 
+   callorigin = 0   totcncttime = 0   nbincalls = 0   nbincallscnct = 0
+   nboutcalls = 0   nboutcallscnct = 0   clrcmd = 1
+
+
+

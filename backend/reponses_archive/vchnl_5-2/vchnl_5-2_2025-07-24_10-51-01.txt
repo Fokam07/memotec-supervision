@@ -1,0 +1,11 @@
+ vchnl:10.1
+   [10.1]   sl = 10   chnl = 1   rowst = 2   state = 2   prefaudio = 10
+   altaudio = 8   faxcap = 1   v110cap = 1   cnct = 1   autodial = 37552
+   homeext = 37154   emul = 2   dgtcode = 1   cpcode = 1
+   signalingcode = 10   mfccode = 1   txgain = 6   rxgain = 0
+   dialplancode = 1   regencode = 3   checkpin = 1   incallingpcode = 1
+   outcallingpcode = 1   modemcap = 1   t38 = 1   abiscap = 1
+   tonerelay = 1   sidmngmt = 24   gprs = 1   cfgstatus = 1   tfo = 1
+   cmd = 1   traps = 1   guardtime = 5   rmask = 0
+
+

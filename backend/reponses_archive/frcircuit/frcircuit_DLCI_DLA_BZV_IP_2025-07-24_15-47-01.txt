@@ -1,0 +1,15 @@
+ n
+   [3.373]   sap = 3   dlci = 373   rowst = 2   prtylvl = 2   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 1   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_BZV_IP   lsap = 41   ldlci = 7
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 4820424   rxfrm = 7047925   txoct = 453962668
+   rxoct = 790045314   txfecn = 0   rxfecn = 0   txbecn = 0
+   rxbecn = 0   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0
+   rxoutdsc = 0   rxcirxcd = 0   fragfails = 0   defragfails = 2
+   dupdsc = 0   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+

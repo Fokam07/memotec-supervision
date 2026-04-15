@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin - CX‑GUARDIAN</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    :root {
+      --bleu: #1e3a8a;
+      --grisBg: #1e293b;
+      --bg: #0f172a;
+      --ok: #16a34a;
+      --warn: #d97706;
+      --err: #dc2626;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Poppins", sans-serif;
+      background: var(--bg);
+      color: #f8fafc;
+      display: flex;
+      min-height: 100vh;
+    }
+    aside {
+      width: 230px;
+      background: var(--bleu);
+      color: #fff;
+      padding: 2rem 1rem;
+      display: flex;
+      flex-direction: column;
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      z-index: 90;
+    }
+    aside a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      display: block;
+      padding: 0.65rem 1rem;
+      border-radius: 0.5rem;
+      margin-bottom: 0.4rem;
+      transition: 0.2s;
+    }
+    aside a:hover {
+      background: rgba(255, 255, 255, 0.15);
+      transform: translateX(5px);
+    }
+    nav {
+      background: var(--bleu);
+      color: #fff;
+      padding: 1rem 2rem;
+      font-weight: 600;
+      font-size: 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: fixed;
+      top: 0;
+      right: 0;
+      left: 230px;
+      z-index: 91;
+    }
+    nav span:first-child {
+      font-weight: 700;
+      font-size: 1.4rem;
+      display: flex;
+      align-items: center;
+      gap: .6rem;
+    }
+    main {
+      flex: 1;
+      margin-left: 230px;
+      margin-top: 80px;
+      padding: 2rem;
+      width: 100%;
+      max-width: 1400px;
+    }
+    .section {
+      background: var(--grisBg);
+      padding: 1.5rem;
+      border-radius: 1rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+      margin-bottom: 2rem;
+    }
+    h2 {
+      margin-bottom: 1rem;
+      color: #93c5fd;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    th, td {
+      padding: 0.7rem;
+      border-bottom: 1px solid #475569;
+    }
+    th {
+      background: #334155;
+      text-align: left;
+      color: #f8fafc;
+    }
+    td {
+      color: #e2e8f0;
+    }
+    .charts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+    .chart-box {
+      background: #1e293b;
+      padding: 1rem;
+      border-radius: 0.75rem;
+      flex: 1;
+      min-width: 250px;
+      box-shadow: 0 1px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .system-settings .setting-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1.2rem;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    .system-settings label {
+      font-weight: 600;
+      color: #f1f5f9;
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .toggle-btn, .update-btn {
+      background-color: #1e40af;
+      color: #fff;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease-in-out;
+      box-shadow: 0 2px 8px rgba(30, 64, 175, 0.4);
+    }
+
+    .toggle-btn:hover,
+    .update-btn:hover {
+      background-color: #1d4ed8;
+      transform: translateY(-1px);
+    }
+
+    .input-interval {
+      width: 90px;
+      padding: 0.45rem;
+      background: #0f172a;
+      border: 1px solid #334155;
+      border-radius: 6px;
+      color: #e2e8f0;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    @media(max-width: 900px) {
+      aside {
+        transform: translateX(-105%);
+        position: absolute;
+      }
+      nav {
+        margin-left: 0;
+        left: 0;
+      }
+      main {
+        margin-left: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <aside>
+    <a href="dashboard.html"><i class="fa-solid fa-chart-simple"></i> Dashboard</a>
+    <a href="equipements.html"><i class="fa-solid fa-server"></i> Équipements</a>
+    <a href="documentation.html" target="_blank"><i class="fa-solid fa-book"></i> Documentation</a>
+    <button onclick="toggleTheme()" class="nav-btn">
+      <i class="fa-solid fa-circle-half-stroke"></i> Thème
+    </button>
+    <button onclick="logout()" class="nav-btn" style="margin-top: auto;"><i class="fa-solid fa-right-from-bracket"></i> Déconnexion</button>
+  </aside>
+
+  <nav>
+    <span><i class="fa-solid fa-shield-halved"></i> CX‑GUARDIAN <small style="opacity:.7;">Admin</small></span>
+    <span id="userTag"><i class="fa-solid fa-user"></i> Chargement...</span>
+  </nav>
+
+  <main>
+    <div class="section system-settings">
+      <h2>⚙️ Paramètres système</h2>
+      <div class="setting-row">
+        <label for="simuToggle">Mode Simulation :</label>
+        <button id="simuToggle" class="toggle-btn" onclick="toggleSimulation()">Chargement...</button>
+      </div>
+
+      <div class="setting-row">
+        <label for="interval">Fréquence des relances (secondes) :</label>
+        <input type="number" id="interval" class="input-interval" min="5" value="30" />
+        <button class="update-btn" onclick="changeInterval()">Mettre à jour</button>
+      </div>
+       <div class="setting-row">
+        <label>Déclencher l'analyse manuelle :</label>
+        <button class="update-btn" onclick="triggerManualAnalysis()">Analyser maintenant</button>
+      </div>
+    </div>
+
+    <div class="section charts">
+      <div class="chart-box">
+        <h3>Statut Global des Logs</h3>
+        <canvas id="chart1"></canvas>
+      </div>
+      <div class="chart-box">
+        <h3>Répartition des États</h3>
+        <canvas id="chart2"></canvas>
+      </div>
+      <div class="chart-box">
+        <h3>Statistiques des Logs</h3>
+        <canvas id="chart3"></canvas>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>🔹 Historique des relances automatiques</h2>
+      <div id="history">
+        <p>Chargement de l'historique...</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>📄 Logs récents</h2>
+      <div id="logs">
+        <p>Chargement des logs...</p>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const API_BASE_URL = "http://127.0.0.1:8000/api"; // URL de base de votre API
+
+    // Fonction de déconnexion
+    function logout() {
+      localStorage.clear();
+      window.location.href = "login.html";
+    }
+
+    // Vérification du rôle et chargement des données
+    document.addEventListener('DOMContentLoaded', async () => {
+      const accessToken = localStorage.getItem('access_token');
+      const username = localStorage.getItem('username');
+      document.getElementById("userTag").innerHTML = `<i class="fa-solid fa-user"></i> ${username || 'Utilisateur'}`;
+
+      // DEBUG LOG: Vérifier la présence de l'accessToken
+      console.log("DEBUG admin.html: Access Token au chargement:", accessToken ? accessToken.substring(0, 10) + "..." : "Non trouvé");
+
+      if (!accessToken) {
+        alert("Vous n'êtes pas connecté. Redirection vers la page de connexion.");
+        logout();
+        return;
+      }
+
+      try {
+        const userRes = await fetch(`${API_BASE_URL}/me`, {
+          headers: { 'Authorization': `Bearer ${accessToken}` }
+        });
+
+        if (!userRes.ok) {
+          // Si le statut n'est pas OK (ex: 401, 403), c'est que le jeton est invalide ou expiré
+          alert("Session expirée ou jeton invalide. Veuillez vous reconnecter.");
+          logout();
+          return;
+        }
+
+        const userInfo = await userRes.json();
+        if (userInfo.role !== "admin") {
+          alert("Accès refusé. Cette page est réservée aux administrateurs.");
+          window.location.href = "dashboard.html"; // Rediriger vers une page accessible
+          return;
+        }
+
+        // Si l'utilisateur est admin, charger les données
+        document.getElementById("userTag").innerHTML = `<i class="fa-solid fa-user"></i> ${userInfo.username} (${userInfo.role})`;
+        loadAdminData();
+        checkSimulationStatus();
+      } catch (error) {
+        console.error("Erreur lors de la vérification de l'utilisateur:", error);
+        alert("Erreur lors de la vérification de l'utilisateur. Veuillez vous reconnecter.");
+        logout();
+      }
+    });
+
+    async function fetchData(url, options = {}) {
+      const accessToken = localStorage.getItem('access_token');
+      if (!accessToken) {
+        logout();
+        throw new Error("Jeton d'accès manquant.");
+      }
+      const defaultHeaders = { 'Authorization': `Bearer ${accessToken}` };
+      const config = {
+        ...options,
+        headers: {
+          ...defaultHeaders,
+          ...options.headers,
+        },
+      };
+
+      const response = await fetch(url, config);
+      if (!response.ok) {
+        if (response.status === 401 || response.status === 403) {
+          alert("Session expirée ou accès non autorisé. Veuillez vous reconnecter.");
+          logout();
+        }
+        throw new Error(`Erreur HTTP: ${response.status} - ${response.statusText}`);
+      }
+      return response.json();
+    }
+
+    async function loadAdminData() {
+      try {
+        // Utilisation des nouvelles routes API
+        const dashboardData = await fetchData(`${API_BASE_URL}/dashboard`);
+        const historyData = await fetchData(`${API_BASE_URL}/admin/analyse_historique`);
+        const logsData = await fetchData(`${API_BASE_URL}/admin/supervision_logs`); 
+
+        renderHistory(historyData);
+        renderLogs(logsData);
+        renderCharts(dashboardData.logs_recents); 
+      } catch (err) {
+        console.error("Erreur lors du chargement des données admin:", err);
+        document.getElementById("history").innerHTML = "<p class='error-message'>Erreur de chargement de l'historique.</p>";
+        document.getElementById("logs").innerHTML = "<p class='error-message'>Erreur de chargement des logs.</p>";
+      }
+    }
+
+    function renderHistory(data) {
+      const el = document.getElementById("history");
+      if (!data || data.length === 0) return el.innerHTML = "<p>Aucune relance automatique enregistrée.</p>";
+      let html = "<table><thead><tr><th>Type</th><th>Horodatage</th><th>Statut</th><th>Message</th></tr></thead><tbody>";
+      data.forEach(e => {
+        html += `<tr>
+                  <td>${e.type_analyse || 'N/A'}</td>
+                  <td>${new Date(e.timestamp).toLocaleString()}</td>
+                  <td>${e.status || 'N/A'}</td>
+                  <td>${e.message || 'N/A'}</td>
+                </tr>`;
+      });
+      html += "</tbody></table>";
+      el.innerHTML = html;
+    }
+
+    function renderLogs(data) {
+      const el = document.getElementById("logs");
+      if (!data || data.length === 0) return el.innerHTML = "<p>Aucun log récent.</p>";
+      let html = "<table><thead><tr><th>Date</th><th>Commande</th><th>Port</th><th>État</th><th>Commentaire</th></tr></thead><tbody>";
+      data.forEach(row => {
+        const analyse = row.analyse_json || {}; 
+        html += `<tr>
+                  <td>${new Date(row.timestamp).toLocaleString()}</td>
+                  <td>${row.nom_commande || 'N/A'}</td>
+                  <td>${row.port_identifier || 'N/A'}</td>
+                  <td>${row.etat_calcule || 'N/A'}</td>
+                  <td>${analyse.commentaire || ""}</td>
+                </tr>`;
+      });
+      html += "</tbody></table>";
+      el.innerHTML = html;
+    }
+
+    let chartInstances = {}; 
+
+    function renderCharts(data) {
+      for (const key in chartInstances) {
+        if (chartInstances[key]) {
+          chartInstances[key].destroy();
+        }
+      }
+      chartInstances = {}; 
+
+      const stats = { OK: 0, ATTENTION: 0, ERREUR: 0 };
+      if (data && data.length > 0) {
+        data.forEach(r => { 
+          const etat = r.etat_calcule ? r.etat_calcule.toUpperCase() : 'UNKNOWN';
+          if (stats.hasOwnProperty(etat)) {
+            stats[etat]++;
+          } else {
+            console.warn(`État inconnu rencontré: ${r.etat_calcule}`);
+          }
+        });
+      }
+
+      const chartConfig = {
+        labels: ["OK", "ATTENTION", "ERREUR"],
+        datasets: [{
+          data: [stats.OK, stats.ATTENTION, stats.ERREUR],
+          backgroundColor: ["#16a34a", "#d97706", "#dc2626"]
+        }]
+      };
+
+      const options = {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: {
+            labels: {
+              color: '#f8fafc' 
+            }
+          }
+        }
+      };
+
+      const ctx1 = document.getElementById('chart1').getContext('2d');
+      chartInstances.chart1 = new Chart(ctx1, { type: 'doughnut', data: chartConfig, options: options });
+
+      const ctx2 = document.getElementById('chart2').getContext('2d');
+      chartInstances.chart2 = new Chart(ctx2, { type: 'pie', data: chartConfig, options: options });
+
+      const ctx3 = document.getElementById('chart3').getContext('2d');
+      chartInstances.chart3 = new Chart(ctx3, { type: 'bar', data: chartConfig, options: options });
+    }
+
+    async function toggleSimulation() {
+      try {
+        const data = await fetchData(`${API_BASE_URL}/toggle-simulation`, { method: "POST" });
+        document.getElementById("simuToggle").innerText = data.active ? "✅ Activé" : "❌ Désactivé";
+        alert(data.message);
+      } catch (error) {
+        console.error("Erreur lors de la bascule du mode simulation:", error);
+        alert("Erreur lors de la bascule du mode simulation.");
+      }
+    }
+
+    async function checkSimulationStatus() {
+      try {
+        const data = await fetchData(`${API_BASE_URL}/simulation-status`);
+        document.getElementById("simuToggle").innerText = data.active ? "✅ Activé" : "❌ Désactivé";
+      } catch (error) {
+        console.error("Erreur lors de la vérification du statut de simulation:", error);
+        document.getElementById("simuToggle").innerText = "Statut inconnu";
+      }
+    }
+
+    async function changeInterval() {
+      const seconds = parseInt(document.getElementById("interval").value);
+      if (isNaN(seconds) || seconds < 5) {
+        alert("Veuillez entrer un intervalle valide (minimum 5 secondes).");
+        return;
+      }
+      try {
+        const data = await fetchData(`${API_BASE_URL}/scheduler/interval`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" }, // Headers sont déjà gérés par fetchData
+          body: JSON.stringify({ seconds: seconds })
+        });
+        alert(data.message || "Fréquence mise à jour avec succès.");
+      } catch (error) {
+        console.error("Erreur lors de la mise à jour de l'intervalle:", error);
+        alert("Erreur lors de la mise à jour de l'intervalle.");
+      }
+    }
+
+    async function triggerManualAnalysis() {
+      try {
+        const data = await fetchData(`${API_BASE_URL}/analyser-etat`, { method: "POST" });
+        alert(data.message);
+        loadAdminData(); // Recharger les données après l'analyse
+      } catch (error) {
+        console.error("Erreur lors du déclenchement de l'analyse manuelle:", error);
+        alert("Erreur lors du déclenchement de l'analyse manuelle.");
+      }
+    }
+  </script>
+  <script src="theme-toggle.js"></script>
+</body>
+</html>

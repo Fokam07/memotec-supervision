@@ -1,0 +1,4 @@
+ vhiststat:3-2
+                            ^
+                 Syntax error
+

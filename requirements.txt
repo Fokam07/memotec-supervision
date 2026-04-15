@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-dotenv
+mysql-connector-python
+passlib[bcrypt]
+python-multipart
+pyjwt
+apscheduler
+
+pip install -r requirements.txt

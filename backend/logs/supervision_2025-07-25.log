@@ -1,0 +1,3548 @@
+🔄 [2025-07-25 00:59:36] Lancement de la supervision Memotec
+📡 [2025-07-25 00:59:36] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 00:59:36] Erreur Telnet
+🔄 [2025-07-25 01:00:03] Lancement de la supervision Memotec
+📡 [2025-07-25 01:00:03] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 01:00:03] Erreur Telnet
+🔄 [2025-07-25 09:08:12] Lancement de la supervision Memotec
+📡 [2025-07-25 09:08:12] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 09:09:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:09:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 09:08:12] Erreur Telnet
+supervisor
+module
+🔄 [2025-07-25 09:10:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:10:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 09:09:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 09:10:01] Erreur Telnet
+🔄 [2025-07-25 09:11:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:11:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 09:12:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:12:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 09:11:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 09:12:01] Erreur Telnet
+🔄 [2025-07-25 09:13:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:13:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 09:14:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:14:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 09:13:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 09:14:01] Erreur Telnet
+🔄 [2025-07-25 09:15:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:15:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 09:15:01] Erreur Telnet
+🔄 [2025-07-25 09:16:02] Lancement de la supervision Memotec
+📡 [2025-07-25 09:16:02] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 09:17:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:17:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 09:16:02] Erreur Telnet
+supervisor
+module
+🔄 [2025-07-25 09:18:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:18:01] Connexion Telnet...
+spawn telnetcan't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46) 10.37.141.80
+
+Trying 10.37.141.80...
+❌ [2025-07-25 09:17:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 09:18:01] Erreur Telnet
+🔄 [2025-07-25 09:19:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:19:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 09:20:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:20:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 09:19:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 09:20:01] Erreur Telnet
+🔄 [2025-07-25 09:21:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:21:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 09:22:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:22:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 09:21:01] Erreur Telnet
+supervisor
+module
+🔄 [2025-07-25 09:23:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:23:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 09:22:01] Erreur Telnet
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:23:01] Erreur Telnet
+🔄 [2025-07-25 09:24:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:24:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:24:01] Erreur Telnet
+🔄 [2025-07-25 09:25:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:25:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:25:01] Erreur Telnet
+🔄 [2025-07-25 09:26:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:26:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:26:01] Erreur Telnet
+🔄 [2025-07-25 09:27:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:27:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:27:01] Erreur Telnet
+🔄 [2025-07-25 09:28:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:28:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:28:01] Erreur Telnet
+🔄 [2025-07-25 09:29:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:29:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:29:01] Erreur Telnet
+🔄 [2025-07-25 09:30:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:30:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:30:01] Erreur Telnet
+🔄 [2025-07-25 09:31:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:31:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:31:01] Erreur Telnet
+🔄 [2025-07-25 09:32:02] Lancement de la supervision Memotec
+📡 [2025-07-25 09:32:02] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:32:02] Erreur Telnet
+🔄 [2025-07-25 09:33:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:33:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:33:01] Erreur Telnet
+🔄 [2025-07-25 09:34:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:34:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:34:01] Erreur Telnet
+🔄 [2025-07-25 09:35:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:35:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:35:01] Erreur Telnet
+🔄 [2025-07-25 09:36:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:36:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:36:01] Erreur Telnet
+🔄 [2025-07-25 09:37:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:37:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:37:01] Erreur Telnet
+🔄 [2025-07-25 09:38:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:38:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:38:01] Erreur Telnet
+🔄 [2025-07-25 09:39:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:39:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:39:01] Erreur Telnet
+🔄 [2025-07-25 09:40:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:40:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:40:01] Erreur Telnet
+🔄 [2025-07-25 09:41:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:41:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:41:01] Erreur Telnet
+🔄 [2025-07-25 09:42:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:42:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:42:01] Erreur Telnet
+🔄 [2025-07-25 09:43:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:43:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:43:01] Erreur Telnet
+🔄 [2025-07-25 09:44:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:44:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:44:01] Erreur Telnet
+🔄 [2025-07-25 09:45:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:45:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:45:01] Erreur Telnet
+🔄 [2025-07-25 09:46:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:46:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:46:01] Erreur Telnet
+🔄 [2025-07-25 09:47:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:47:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:47:01] Erreur Telnet
+🔄 [2025-07-25 09:48:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:48:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:48:01] Erreur Telnet
+🔄 [2025-07-25 09:49:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:49:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:49:01] Erreur Telnet
+🔄 [2025-07-25 09:50:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:50:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:50:01] Erreur Telnet
+🔄 [2025-07-25 09:51:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:51:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:51:01] Erreur Telnet
+🔄 [2025-07-25 09:52:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:52:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:52:01] Erreur Telnet
+🔄 [2025-07-25 09:53:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:53:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:53:01] Erreur Telnet
+🔄 [2025-07-25 09:54:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:54:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:54:01] Erreur Telnet
+🔄 [2025-07-25 09:55:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:55:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:55:01] Erreur Telnet
+🔄 [2025-07-25 09:56:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:56:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:56:01] Erreur Telnet
+🔄 [2025-07-25 09:57:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:57:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:57:01] Erreur Telnet
+🔄 [2025-07-25 09:58:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:58:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:58:01] Erreur Telnet
+🔄 [2025-07-25 09:59:01] Lancement de la supervision Memotec
+📡 [2025-07-25 09:59:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 09:59:01] Erreur Telnet
+🔄 [2025-07-25 10:00:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:00:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:00:01] Erreur Telnet
+🔄 [2025-07-25 10:01:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:01:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:01:01] Erreur Telnet
+🔄 [2025-07-25 10:02:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:02:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:02:01] Erreur Telnet
+🔄 [2025-07-25 10:03:02] Lancement de la supervision Memotec
+📡 [2025-07-25 10:03:02] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:03:02] Erreur Telnet
+🔄 [2025-07-25 10:04:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:04:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:04:01] Erreur Telnet
+🔄 [2025-07-25 10:05:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:05:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:05:01] Erreur Telnet
+🔄 [2025-07-25 10:06:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:06:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:06:01] Erreur Telnet
+🔄 [2025-07-25 10:07:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:07:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+supervisor
+module
+🔄 [2025-07-25 10:08:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:08:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 10:07:01] Erreur Telnet
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:08:01] Erreur Telnet
+🔄 [2025-07-25 10:09:02] Lancement de la supervision Memotec
+📡 [2025-07-25 10:09:02] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:09:02] Erreur Telnet
+🔄 [2025-07-25 10:10:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:10:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:10:01] Erreur Telnet
+🔄 [2025-07-25 10:11:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:11:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:11:01] Erreur Telnet
+🔄 [2025-07-25 10:12:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:12:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:12:01] Erreur Telnet
+🔄 [2025-07-25 10:13:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:13:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:13:01] Erreur Telnet
+🔄 [2025-07-25 10:14:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:14:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:14:01] Erreur Telnet
+🔄 [2025-07-25 10:15:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:15:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:15:01] Erreur Telnet
+🔄 [2025-07-25 10:16:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:16:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:16:01] Erreur Telnet
+🔄 [2025-07-25 10:17:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:17:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:17:01] Erreur Telnet
+🔄 [2025-07-25 10:18:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:18:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:18:01] Erreur Telnet
+🔄 [2025-07-25 10:19:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:19:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:19:01] Erreur Telnet
+🔄 [2025-07-25 10:20:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:20:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+supervisor
+module
+🔄 [2025-07-25 10:21:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:21:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 10:20:01] Erreur Telnet
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:21:01] Erreur Telnet
+🔄 [2025-07-25 10:22:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:22:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:22:01] Erreur Telnet
+🔄 [2025-07-25 10:23:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:23:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:23:01] Erreur Telnet
+🔄 [2025-07-25 10:24:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:24:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:24:01] Erreur Telnet
+🔄 [2025-07-25 10:25:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:25:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:25:01] Erreur Telnet
+🔄 [2025-07-25 10:26:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:26:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:26:01] Erreur Telnet
+🔄 [2025-07-25 10:27:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:27:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 10:28:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:28:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 10:27:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 10:28:01] Erreur Telnet
+🔄 [2025-07-25 10:29:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:29:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 10:30:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:30:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 10:29:01] Erreur Telnet
+supervisor
+module
+🔄 [2025-07-25 10:31:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:31:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 10:30:01] Erreur Telnet
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:31:01] Erreur Telnet
+🔄 [2025-07-25 10:32:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:32:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 10:33:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:33:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 10:32:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 10:33:01] Erreur Telnet
+🔄 [2025-07-25 10:34:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:34:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 10:35:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:35:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)Trying 10.37.141.80...
+
+❌ [2025-07-25 10:34:01] Erreur Telnet
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:35:01] Erreur Telnet
+🔄 [2025-07-25 10:36:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:36:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:36:01] Erreur Telnet
+🔄 [2025-07-25 10:37:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:37:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$cmd\r""
+    ("foreach" body line 2)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 10:37:01] Erreur Telnet
+🔄 [2025-07-25 10:38:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:38:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:38:01] Erreur Telnet
+🔄 [2025-07-25 10:39:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:39:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:39:01] Erreur Telnet
+🔄 [2025-07-25 10:40:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:40:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:40:01] Erreur Telnet
+🔄 [2025-07-25 10:41:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:41:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:41:01] Erreur Telnet
+🔄 [2025-07-25 10:42:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:42:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:42:01] Erreur Telnet
+🔄 [2025-07-25 10:43:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:43:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:43:01] Erreur Telnet
+🔄 [2025-07-25 10:44:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:44:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:44:01] Erreur Telnet
+🔄 [2025-07-25 10:45:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:45:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:45:01] Erreur Telnet
+🔄 [2025-07-25 10:46:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:46:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:46:01] Erreur Telnet
+🔄 [2025-07-25 10:47:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:47:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:47:01] Erreur Telnet
+🔄 [2025-07-25 10:48:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:48:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:48:01] Erreur Telnet
+🔄 [2025-07-25 10:49:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:49:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:49:01] Erreur Telnet
+🔄 [2025-07-25 10:50:02] Lancement de la supervision Memotec
+📡 [2025-07-25 10:50:02] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:50:02] Erreur Telnet
+🔄 [2025-07-25 10:51:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:51:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:51:01] Erreur Telnet
+🔄 [2025-07-25 10:52:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:52:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 10:52:01] Erreur Telnet
+🔄 [2025-07-25 10:53:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:53:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 10:54:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:54:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+Trying 10.37.141.80...
+❌ [2025-07-25 10:53:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 10:54:01] Erreur Telnet
+🔄 [2025-07-25 10:55:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:55:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 10:56:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:56:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 10:55:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 10:57:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:57:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 10:56:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 10:57:01] Erreur Telnet
+🔄 [2025-07-25 10:58:01] Lancement de la supervision Memotec
+📡 [2025-07-25 10:58:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 10:59:02] Lancement de la supervision Memotec
+📡 [2025-07-25 10:59:02] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 10:58:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 11:00:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:00:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 10:59:02] Erreur Telnet
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:00:01] Erreur Telnet
+🔄 [2025-07-25 11:01:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:01:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:01:01] Erreur Telnet
+🔄 [2025-07-25 11:02:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:02:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:02:01] Erreur Telnet
+🔄 [2025-07-25 11:03:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:03:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:03:01] Erreur Telnet
+🔄 [2025-07-25 11:04:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:04:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:04:01] Erreur Telnet
+🔄 [2025-07-25 11:05:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:05:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+supervisor
+module
+🔄 [2025-07-25 11:06:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:06:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:05:01] Erreur Telnet
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:06:01] Erreur Telnet
+🔄 [2025-07-25 11:07:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:07:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:07:01] Erreur Telnet
+🔄 [2025-07-25 11:08:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:08:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:08:01] Erreur Telnet
+🔄 [2025-07-25 11:09:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:09:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:09:01] Erreur Telnet
+🔄 [2025-07-25 11:10:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:10:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:10:01] Erreur Telnet
+🔄 [2025-07-25 11:11:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:11:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:11:01] Erreur Telnet
+🔄 [2025-07-25 11:12:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:12:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:12:01] Erreur Telnet
+🔄 [2025-07-25 11:13:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:13:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:13:01] Erreur Telnet
+🔄 [2025-07-25 11:14:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:14:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:14:01] Erreur Telnet
+🔄 [2025-07-25 11:15:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:15:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:15:01] Erreur Telnet
+🔄 [2025-07-25 11:16:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:16:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:16:01] Erreur Telnet
+🔄 [2025-07-25 11:17:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:17:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:17:01] Erreur Telnet
+🔄 [2025-07-25 11:18:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:18:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:18:01] Erreur Telnet
+🔄 [2025-07-25 11:19:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:19:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:19:01] Erreur Telnet
+🔄 [2025-07-25 11:20:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:20:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 11:21:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:21:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:20:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:21:01] Erreur Telnet
+🔄 [2025-07-25 11:22:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:22:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 11:23:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:23:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:22:01] Erreur Telnet
+supervisor
+module
+🔄 [2025-07-25 11:24:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:24:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:23:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:24:01] Erreur Telnet
+🔄 [2025-07-25 11:25:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:25:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 11:26:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:26:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:25:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:26:01] Erreur Telnet
+🔄 [2025-07-25 11:27:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:27:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 11:28:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:28:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:27:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:28:01] Erreur Telnet
+🔄 [2025-07-25 11:29:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:29:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 11:30:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:30:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+spawn telnet 10.37.141.80❌ [2025-07-25 11:29:01] Erreur Telnet
+
+Trying 10.37.141.80...
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:30:01] Erreur Telnet
+🔄 [2025-07-25 11:31:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:31:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 11:32:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:32:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+spawn telnet 10.37.141.80
+❌ [2025-07-25 11:31:01] Erreur Telnet
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 11:33:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:33:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:32:01] Erreur Telnet
+supervisor
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$cmd\r""
+    ("foreach" body line 2)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:33:01] Erreur Telnet
+🔄 [2025-07-25 11:34:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:34:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:34:01] Erreur Telnet
+🔄 [2025-07-25 11:35:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:35:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:35:01] Erreur Telnet
+🔄 [2025-07-25 11:36:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:36:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:36:01] Erreur Telnet
+🔄 [2025-07-25 11:37:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:37:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:37:01] Erreur Telnet
+🔄 [2025-07-25 11:38:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:38:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:38:01] Erreur Telnet
+🔄 [2025-07-25 11:39:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:39:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:39:01] Erreur Telnet
+🔄 [2025-07-25 11:40:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:40:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:40:01] Erreur Telnet
+🔄 [2025-07-25 11:41:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:41:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:41:01] Erreur Telnet
+🔄 [2025-07-25 11:42:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:42:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 11:43:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:43:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:42:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:43:01] Erreur Telnet
+🔄 [2025-07-25 11:44:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:44:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 11:45:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:45:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:44:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:45:01] Erreur Telnet
+🔄 [2025-07-25 11:46:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:46:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 11:47:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:47:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:46:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:47:01] Erreur Telnet
+🔄 [2025-07-25 11:48:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:48:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 11:49:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:49:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:48:01] Erreur Telnet
+supervisor
+module
+🔄 [2025-07-25 11:50:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:50:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:49:01] Erreur Telnet
+supervisor
+module
+🔄 [2025-07-25 11:51:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:51:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:50:01] Erreur Telnet
+supervisor
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$cmd\r""
+    ("foreach" body line 2)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:51:01] Erreur Telnet
+🔄 [2025-07-25 11:52:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:52:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:52:01] Erreur Telnet
+🔄 [2025-07-25 11:53:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:53:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$cmd\r""
+    ("foreach" body line 2)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:53:01] Erreur Telnet
+🔄 [2025-07-25 11:54:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:54:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:54:01] Erreur Telnet
+🔄 [2025-07-25 11:55:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:55:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:55:01] Erreur Telnet
+🔄 [2025-07-25 11:56:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:56:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 11:56:01] Erreur Telnet
+🔄 [2025-07-25 11:57:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:57:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 11:58:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:58:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:57:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:58:01] Erreur Telnet
+🔄 [2025-07-25 11:59:01] Lancement de la supervision Memotec
+📡 [2025-07-25 11:59:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 12:00:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:00:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 11:59:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 12:00:01] Erreur Telnet
+🔄 [2025-07-25 12:01:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:01:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 12:02:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:02:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 12:01:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 12:02:01] Erreur Telnet
+🔄 [2025-07-25 12:03:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:03:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 12:04:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:04:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 12:03:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 12:04:01] Erreur Telnet
+🔄 [2025-07-25 12:05:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:05:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 12:06:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:06:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 12:05:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 12:06:01] Erreur Telnet
+🔄 [2025-07-25 12:07:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:07:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 12:08:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:08:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 12:07:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 12:08:01] Erreur Telnet
+🔄 [2025-07-25 12:09:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:09:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 12:10:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:10:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 12:09:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 12:10:01] Erreur Telnet
+🔄 [2025-07-25 12:11:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:11:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 12:12:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:12:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 12:11:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 12:12:01] Erreur Telnet
+🔄 [2025-07-25 12:13:02] Lancement de la supervision Memotec
+📡 [2025-07-25 12:13:02] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 12:14:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:14:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 12:13:02] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 12:14:01] Erreur Telnet
+🔄 [2025-07-25 12:15:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:15:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 12:16:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:16:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 12:15:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 12:16:01] Erreur Telnet
+🔄 [2025-07-25 12:17:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:17:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 12:17:01] Erreur Telnet
+🔄 [2025-07-25 12:18:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:18:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 12:19:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:19:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 12:18:01] Erreur Telnet
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:19:01] Erreur Telnet
+🔄 [2025-07-25 12:20:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:20:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:20:01] Erreur Telnet
+🔄 [2025-07-25 12:21:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:21:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:21:01] Erreur Telnet
+🔄 [2025-07-25 12:22:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:22:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:22:01] Erreur Telnet
+🔄 [2025-07-25 12:23:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:23:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:23:01] Erreur Telnet
+🔄 [2025-07-25 12:24:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:24:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:24:01] Erreur Telnet
+🔄 [2025-07-25 12:25:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:25:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:25:01] Erreur Telnet
+🔄 [2025-07-25 12:26:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:26:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:26:01] Erreur Telnet
+🔄 [2025-07-25 12:27:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:27:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:27:01] Erreur Telnet
+🔄 [2025-07-25 12:28:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:28:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:28:01] Erreur Telnet
+🔄 [2025-07-25 12:29:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:29:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:29:01] Erreur Telnet
+🔄 [2025-07-25 12:30:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:30:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:30:01] Erreur Telnet
+🔄 [2025-07-25 12:31:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:31:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 12:31:01] Erreur Telnet
+🔄 [2025-07-25 12:32:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:32:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:32:01] Erreur Telnet
+🔄 [2025-07-25 12:33:02] Lancement de la supervision Memotec
+📡 [2025-07-25 12:33:02] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:33:02] Erreur Telnet
+🔄 [2025-07-25 12:34:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:34:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:34:01] Erreur Telnet
+🔄 [2025-07-25 12:35:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:35:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:35:01] Erreur Telnet
+🔄 [2025-07-25 12:36:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:36:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:36:01] Erreur Telnet
+🔄 [2025-07-25 12:37:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:37:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:37:01] Erreur Telnet
+🔄 [2025-07-25 12:38:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:38:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:38:01] Erreur Telnet
+🔄 [2025-07-25 12:39:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:39:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:39:01] Erreur Telnet
+🔄 [2025-07-25 12:40:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:40:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:40:01] Erreur Telnet
+🔄 [2025-07-25 12:41:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:41:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:41:01] Erreur Telnet
+🔄 [2025-07-25 12:42:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:42:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:42:01] Erreur Telnet
+🔄 [2025-07-25 12:43:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:43:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:43:01] Erreur Telnet
+🔄 [2025-07-25 12:44:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:44:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:44:01] Erreur Telnet
+🔄 [2025-07-25 12:45:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:45:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:45:01] Erreur Telnet
+🔄 [2025-07-25 12:46:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:46:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:46:01] Erreur Telnet
+🔄 [2025-07-25 12:47:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:47:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:47:01] Erreur Telnet
+🔄 [2025-07-25 12:48:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:48:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:48:01] Erreur Telnet
+🔄 [2025-07-25 12:49:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:49:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:49:01] Erreur Telnet
+🔄 [2025-07-25 12:50:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:50:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:50:01] Erreur Telnet
+🔄 [2025-07-25 12:51:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:51:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:51:01] Erreur Telnet
+🔄 [2025-07-25 12:52:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:52:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:52:01] Erreur Telnet
+🔄 [2025-07-25 12:53:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:53:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:53:01] Erreur Telnet
+🔄 [2025-07-25 12:54:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:54:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:54:01] Erreur Telnet
+🔄 [2025-07-25 12:55:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:55:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:55:01] Erreur Telnet
+🔄 [2025-07-25 12:56:02] Lancement de la supervision Memotec
+📡 [2025-07-25 12:56:02] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:56:02] Erreur Telnet
+🔄 [2025-07-25 12:57:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:57:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:57:01] Erreur Telnet
+🔄 [2025-07-25 12:58:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:58:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:58:01] Erreur Telnet
+🔄 [2025-07-25 12:59:01] Lancement de la supervision Memotec
+📡 [2025-07-25 12:59:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 12:59:01] Erreur Telnet
+🔄 [2025-07-25 13:00:01] Lancement de la supervision Memotec
+📡 [2025-07-25 13:00:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 13:00:01] Erreur Telnet
+🔄 [2025-07-25 13:01:01] Lancement de la supervision Memotec
+📡 [2025-07-25 13:01:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 13:01:01] Erreur Telnet
+🔄 [2025-07-25 13:02:01] Lancement de la supervision Memotec
+📡 [2025-07-25 13:02:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 13:02:01] Erreur Telnet
+🔄 [2025-07-25 13:03:01] Lancement de la supervision Memotec
+📡 [2025-07-25 13:03:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 13:03:01] Erreur Telnet
+🔄 [2025-07-25 13:04:01] Lancement de la supervision Memotec
+📡 [2025-07-25 13:04:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 13:04:01] Erreur Telnet
+🔄 [2025-07-25 13:05:01] Lancement de la supervision Memotec
+📡 [2025-07-25 13:05:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 13:05:01] Erreur Telnet
+🔄 [2025-07-25 13:06:01] Lancement de la supervision Memotec
+📡 [2025-07-25 13:06:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+supervisor
+module
+🔄 [2025-07-25 13:07:01] Lancement de la supervision Memotec
+📡 [2025-07-25 13:07:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 13:06:01] Erreur Telnet
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 13:07:01] Erreur Telnet
+🔄 [2025-07-25 13:08:01] Lancement de la supervision Memotec
+📡 [2025-07-25 13:08:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 13:08:01] Erreur Telnet
+🔄 [2025-07-25 13:09:01] Lancement de la supervision Memotec
+📡 [2025-07-25 13:09:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 13:09:01] Erreur Telnet
+🔄 [2025-07-25 13:10:01] Lancement de la supervision Memotec
+📡 [2025-07-25 13:10:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 13:10:01] Erreur Telnet
+🔄 [2025-07-25 13:11:01] Lancement de la supervision Memotec
+📡 [2025-07-25 13:11:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 13:11:01] Erreur Telnet
+🔄 [2025-07-25 13:12:01] Lancement de la supervision Memotec
+📡 [2025-07-25 13:12:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 13:12:01] Erreur Telnet
+🔄 [2025-07-25 13:13:01] Lancement de la supervision Memotec
+📡 [2025-07-25 13:13:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 13:13:01] Erreur Telnet
+🔄 [2025-07-25 13:14:02] Lancement de la supervision Memotec
+📡 [2025-07-25 13:14:02] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 13:14:02] Erreur Telnet
+🔄 [2025-07-25 13:15:01] Lancement de la supervision Memotec
+📡 [2025-07-25 13:15:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+Connected to 10.37.141.80.
+Escape character is '^]'.
+Connection closed by foreign host.
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 13:15:01] Erreur Telnet
+🔄 [2025-07-25 13:16:01] Lancement de la supervision Memotec
+📡 [2025-07-25 13:16:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 13:16:01] Erreur Telnet
+🔄 [2025-07-25 13:17:01] Lancement de la supervision Memotec
+📡 [2025-07-25 13:17:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2025-07-25 13:17:01] Erreur Telnet
+🔄 [2025-07-25 13:18:01] Lancement de la supervision Memotec
+📡 [2025-07-25 13:18:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 13:19:01] Lancement de la supervision Memotec
+📡 [2025-07-25 13:19:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+spawn telnet 10.37.141.80
+❌ [2025-07-25 13:18:01] Erreur Telnet
+Trying 10.37.141.80...
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 13:19:01] Erreur Telnet
+🔄 [2025-07-25 13:20:01] Lancement de la supervision Memotec
+📡 [2025-07-25 13:20:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 13:21:01] Lancement de la supervision Memotec
+📡 [2025-07-25 13:21:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 13:20:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2025-07-25 13:22:01] Lancement de la supervision Memotec
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+📡 [2025-07-25 13:22:01] Connexion Telnet...
+❌ [2025-07-25 13:21:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2025-07-25 13:22:01] Erreur Telnet
+🔄 [2025-07-25 13:23:01] Lancement de la supervision Memotec
+📡 [2025-07-25 13:23:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...

@@ -1,0 +1,58 @@
+ frpvc
+   [1.371]   sap = 1   dlci = 371   lclcfg = 2   pvcstat = 2
+
+
+ n
+   [1.374]   sap = 1   dlci = 374   lclcfg = 2   pvcstat = 2
+
+ n
+   [1.377]   sap = 1   dlci = 377   lclcfg = 2   pvcstat = 2
+
+ n
+   [1.874]   sap = 1   dlci = 874   lclcfg = 2   pvcstat = 1
+
+ n
+   [3.370]   sap = 3   dlci = 370   lclcfg = 2   pvcstat = 2
+
+ n
+   [3.373]   sap = 3   dlci = 373   lclcfg = 2   pvcstat = 2
+
+ n
+   [3.376]   sap = 3   dlci = 376   lclcfg = 2   pvcstat = 2
+
+ n
+   [3.821]   sap = 3   dlci = 821   lclcfg = 2   pvcstat = 2
+
+ n
+   [3.822]   sap = 3   dlci = 822   lclcfg = 2   pvcstat = 2
+
+ n
+   [3.825]   sap = 3   dlci = 825   lclcfg = 2   pvcstat = 1
+
+ n
+   [3.826]   sap = 3   dlci = 826   lclcfg = 2   pvcstat = 2
+
+ n
+   [3.862]   sap = 3   dlci = 862   lclcfg = 2   pvcstat = 2
+
+ n
+   [3.874]   sap = 3   dlci = 874   lclcfg = 1   pvcstat = 2
+
+ n
+   [6.372]   sap = 6   dlci = 372   lclcfg = 2   pvcstat = 2
+
+ n
+   [6.375]   sap = 6   dlci = 375   lclcfg = 2   pvcstat = 2
+
+ n
+   [6.378]   sap = 6   dlci = 378   lclcfg = 2   pvcstat = 2
+
+ n
+
+No more information for group
+
+ n
+
+No more information for group
+
+

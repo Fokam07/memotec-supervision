@@ -1,0 +1,11 @@
+ vchnlstat:10.1
+   [10.1]   sl = 10   chnl = 1   rmtsl = 9   rmtchnl = 1   state = 1
+   dspchnl = 622   lnkestreqtime = 3976986   lnkestcnftime = 3976987
+   cnctreqtime = 3976987   cnctcnftime = 3977002   discnctreqtime = 3977033
+   discnctcnftime = 3977034   discnctcause = 16   callingnb = 
+   callingsubadd =    validpin =    route = 37552   callednb = 37552
+   calledsubadd =    callorigin = 2   totcncttime = 93912
+   nbincalls = 1564   nbincallscnct = 1406   nboutcalls = 1580
+   nboutcallscnct = 1522   clrcmd = 1
+
+

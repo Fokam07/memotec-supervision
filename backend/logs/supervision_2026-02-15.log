@@ -1,0 +1,2026 @@
+🔄 [2026-02-15 22:07:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:07:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:08:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:08:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:07:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:08:01] Erreur Telnet
+🔄 [2026-02-15 22:09:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:09:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:10:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:10:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:09:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:10:01] Erreur Telnet
+🔄 [2026-02-15 22:11:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:11:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:12:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:12:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:11:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:12:01] Erreur Telnet
+🔄 [2026-02-15 22:13:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:13:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:14:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:14:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:13:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:14:01] Erreur Telnet
+🔄 [2026-02-15 22:15:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:15:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:16:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:16:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:15:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:17:01] Lancement de la supervision Memotec
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:16:01] Erreur Telnet
+📡 [2026-02-15 22:17:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:18:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:18:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:17:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+🔄 [2026-02-15 22:19:02] Lancement de la supervision Memotec
+❌ [2026-02-15 22:18:01] Erreur Telnet
+📡 [2026-02-15 22:19:02] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:20:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:20:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:19:02] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:20:01] Erreur Telnet
+🔄 [2026-02-15 22:21:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:21:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:22:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:22:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:21:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:22:01] Erreur Telnet
+🔄 [2026-02-15 22:23:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:23:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:24:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:24:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:23:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:25:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:25:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:24:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:26:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:26:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:25:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:26:01] Erreur Telnet
+🔄 [2026-02-15 22:27:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:27:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:28:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:28:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:27:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:28:01] Erreur Telnet
+🔄 [2026-02-15 22:29:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:29:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:30:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:30:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:29:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:30:01] Erreur Telnet
+🔄 [2026-02-15 22:31:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:31:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:32:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:32:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+Trying 10.37.141.80...
+❌ [2026-02-15 22:31:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:32:01] Erreur Telnet
+🔄 [2026-02-15 22:33:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:33:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:34:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:34:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:33:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:34:01] Erreur Telnet
+🔄 [2026-02-15 22:35:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:35:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:36:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:36:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:35:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:37:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:37:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:36:01] Erreur Telnet
+supervisor
+module
+🔄 [2026-02-15 22:38:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:38:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:37:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+telnet: Unable to connect to remote host: No route to host
+send: spawn id exp3 not open
+    while executing
+"send "$password\r""
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 41)
+❌ [2026-02-15 22:38:01] Erreur Telnet
+🔄 [2026-02-15 22:39:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:39:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:40:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:40:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:39:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:40:01] Erreur Telnet
+🔄 [2026-02-15 22:41:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:41:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:42:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:42:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:41:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:42:01] Erreur Telnet
+🔄 [2026-02-15 22:43:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:43:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:44:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:44:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:43:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:44:01] Erreur Telnet
+🔄 [2026-02-15 22:45:02] Lancement de la supervision Memotec
+📡 [2026-02-15 22:45:02] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:46:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:46:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:45:02] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:46:01] Erreur Telnet
+🔄 [2026-02-15 22:47:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:47:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:48:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:48:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:47:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:48:01] Erreur Telnet
+🔄 [2026-02-15 22:49:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:49:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:50:02] Lancement de la supervision Memotec
+📡 [2026-02-15 22:50:02] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+spawn ❌ [2026-02-15 22:49:01] Erreur Telnet
+telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:51:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:51:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:50:02] Erreur Telnet
+supervisor
+module
+🔄 [2026-02-15 22:52:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:52:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:51:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:52:01] Erreur Telnet
+🔄 [2026-02-15 22:53:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:53:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:54:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:54:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:53:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:54:01] Erreur Telnet
+🔄 [2026-02-15 22:55:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:55:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 22:56:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:56:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+Trying 10.37.141.80...
+❌ [2026-02-15 22:55:01] Erreur Telnet
+supervisor
+module
+🔄 [2026-02-15 22:57:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:57:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:56:01] Erreur Telnet
+supervisor
+module
+🔄 [2026-02-15 22:58:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:58:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:57:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:58:01] Erreur Telnet
+🔄 [2026-02-15 22:59:01] Lancement de la supervision Memotec
+📡 [2026-02-15 22:59:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:00:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:00:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 22:59:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:00:01] Erreur Telnet
+🔄 [2026-02-15 23:01:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:01:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:02:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:02:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:01:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:02:01] Erreur Telnet
+🔄 [2026-02-15 23:03:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:03:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:04:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:04:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:03:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:05:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:05:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:04:01] Erreur Telnet
+supervisor
+module
+🔄 [2026-02-15 23:06:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:06:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:05:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:07:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:07:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:06:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:08:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:08:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:07:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:08:01] Erreur Telnet
+🔄 [2026-02-15 23:09:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:09:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:10:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:10:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+spawn ❌ [2026-02-15 23:09:01] Erreur Telnet
+telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:11:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:11:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:10:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+🔄 [2026-02-15 23:12:01] Lancement de la supervision Memotec
+❌ [2026-02-15 23:11:01] Erreur Telnet
+📡 [2026-02-15 23:12:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:13:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:13:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:12:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:13:01] Erreur Telnet
+🔄 [2026-02-15 23:14:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:14:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:15:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:15:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:14:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:15:01] Erreur Telnet
+🔄 [2026-02-15 23:16:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:16:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:17:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:17:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+spawn telnet 10.37.141.80
+❌ [2026-02-15 23:16:01] Erreur Telnet
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:18:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:18:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:17:01] Erreur Telnet
+supervisor
+module
+🔄 [2026-02-15 23:19:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:19:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:18:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:19:01] Erreur Telnet
+🔄 [2026-02-15 23:20:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:20:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:21:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:21:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:20:01] Erreur Telnet
+supervisor
+module
+🔄 [2026-02-15 23:22:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:22:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:21:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:22:01] Erreur Telnet
+🔄 [2026-02-15 23:23:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:23:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:24:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:24:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:23:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:24:01] Erreur Telnet
+🔄 [2026-02-15 23:25:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:25:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:26:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:26:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:25:01] Erreur Telnet
+supervisor
+module
+🔄 [2026-02-15 23:27:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:27:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:26:01] Erreur Telnet
+supervisor
+module
+🔄 [2026-02-15 23:28:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:28:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:27:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:28:01] Erreur Telnet
+🔄 [2026-02-15 23:29:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:29:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:30:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:30:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:29:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:31:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:31:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:30:01] Erreur Telnet
+supervisor
+module
+🔄 [2026-02-15 23:32:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:32:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+Trying 10.37.141.80...
+❌ [2026-02-15 23:31:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:32:01] Erreur Telnet
+🔄 [2026-02-15 23:33:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:33:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:34:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:34:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:33:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:34:01] Erreur Telnet
+🔄 [2026-02-15 23:35:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:35:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:36:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:36:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:35:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:36:01] Erreur Telnet
+🔄 [2026-02-15 23:37:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:37:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:38:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:38:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:37:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:39:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:39:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:38:01] Erreur Telnet
+supervisor
+module
+🔄 [2026-02-15 23:40:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:40:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:39:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:40:01] Erreur Telnet
+🔄 [2026-02-15 23:41:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:41:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:42:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:42:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:41:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:42:01] Erreur Telnet
+🔄 [2026-02-15 23:43:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:43:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:43:01] Erreur Telnet
+🔄 [2026-02-15 23:44:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:44:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:44:01] Erreur Telnet
+🔄 [2026-02-15 23:45:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:45:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:46:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:46:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:45:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:46:01] Erreur Telnet
+🔄 [2026-02-15 23:47:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:47:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:48:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:48:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:47:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+🔄 [2026-02-15 23:49:02] Lancement de la supervision Memotec
+❌ [2026-02-15 23:48:01] Erreur Telnet
+📡 [2026-02-15 23:49:02] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:50:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:50:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:49:02] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:50:01] Erreur Telnet
+🔄 [2026-02-15 23:51:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:51:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:52:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:52:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+Trying 10.37.141.80...
+❌ [2026-02-15 23:51:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:52:01] Erreur Telnet
+🔄 [2026-02-15 23:53:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:53:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:54:01] Lancement de la supervision Memotec
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+📡 [2026-02-15 23:54:01] Connexion Telnet...
+❌ [2026-02-15 23:53:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:55:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:55:01] Connexion Telnet...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:54:01] Erreur Telnet
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:55:01] Erreur Telnet
+🔄 [2026-02-15 23:56:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:56:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:57:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:57:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:56:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:57:01] Erreur Telnet
+🔄 [2026-02-15 23:58:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:58:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+supervisor
+module
+🔄 [2026-02-15 23:59:01] Lancement de la supervision Memotec
+📡 [2026-02-15 23:59:01] Connexion Telnet...
+spawn telnet 10.37.141.80
+Trying 10.37.141.80...
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:58:01] Erreur Telnet
+supervisor
+module
+can't read "expect_out(1,string)": no such variable
+    while executing
+"set output $expect_out(1,string)"
+    ("foreach" body line 4)
+    invoked from within
+"foreach cmd {"module" "sysinfo"} {
+    send "$cmd\r"
+    expect -re "(.*)\r\nMUX_DLA_950e:"
+    set output $expect_out(1,string)
+    save_output $cmd ..."
+    (file "/mnt/c/Users/PRINCE/Documents/memotec-supervision/backend/run_memotec_command.exp" line 46)
+❌ [2026-02-15 23:59:01] Erreur Telnet

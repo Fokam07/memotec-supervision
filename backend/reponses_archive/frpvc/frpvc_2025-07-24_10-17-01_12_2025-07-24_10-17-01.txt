@@ -1,0 +1,3 @@
+ n
+   [3.874]   sap = 3   dlci = 874   lclcfg = 1   pvcstat = 2
+

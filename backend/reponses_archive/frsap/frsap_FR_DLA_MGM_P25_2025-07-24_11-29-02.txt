@@ -1,0 +1,16 @@
+ n
+   [10]   sap = 10   rowst = 2   alias = FR_DLA_MGM_P25   link = Sync10_MGM_P25
+   type = 1   addrlen = 2   cmgt = 2   rscalloc = 80   lmgt = 3
+   iftype = 2   t391 = 10   t392 = 15   n391 = 6   n392 = 3   n393 = 4
+   mode = 1   q1 = 0   q2 = 0   q3 = 0   q4 = 0   dial = 0   ftr = 0
+   lmiflavor = 3   simplextxch = 0   simplexrxch = 0   gen = 1
+   gendlci = 16   gensize = 32   genfrm = 1   gendly = 50   biltmr = 1440
+   saptrap1 = 1   fragmode = 1   fragsz = 64   rmask = 0   rdtmr = 0
+   lmstate = 1   clmgt = 3   txfrm = 3362   rxfrm = 2   txoct = 139158
+   rxoct = 68   txlmfrm = 805601   rxlmfrm = 805601   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxinvdsc = 4   rxbstdsc = 41716   rxmscdsc = 9126   rxcirxcd = 0
+   rxshtdsc = 13333   lmflddsc = 0   lmseqdsc = 0   lmtm = 10901
+   lmstdsc = 0   lmenqdsc = 0   lmupdsc = 0   q1c = 0   q2c = 0
+   q3c = 0   q4c = 0
+

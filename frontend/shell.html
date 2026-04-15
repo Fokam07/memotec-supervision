@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Terminal - CX-GUARDIAN</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Fira Code', monospace;
+      background: #0f172a;
+      color: #38bdf8;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: #1e3a8a;
+      color: #fff;
+      padding: 1rem;
+      font-weight: bold;
+      font-size: 1.2rem;
+      text-align: center;
+      letter-spacing: 1px;
+    }
+
+    #terminal {
+      flex: 1;
+      padding: 1rem;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .line {
+      white-space: pre-wrap;
+    }
+
+    .input-line {
+      display: flex;
+      align-items: center;
+      padding: 1rem;
+      background: #1e293b;
+      border-top: 1px solid #334155;
+    }
+
+    .prompt {
+      color: #16e1ff;
+      margin-right: 0.5rem;
+    }
+
+    input {
+      flex: 1;
+      background: transparent;
+      border: none;
+      color: #38bdf8;
+      font: inherit;
+      outline: none;
+    }
+
+    .output {
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+  <header>🖥️ Terminal CX-GUARDIAN</header>
+
+  <div id="terminal">
+    <div class="line">Bienvenue dans l'environnement Shell sécurisé.</div>
+    <div class="line">Tapez une commande et appuyez sur Entrée.</div>
+  </div>
+
+  <div class="input-line">
+    <span class="prompt">cx@guardian:~$</span>
+    <input type="text" id="commandInput" autocomplete="off" autofocus />
+  </div>
+
+  <script>
+    const terminal = document.getElementById("terminal");
+    const input = document.getElementById("commandInput");
+
+    input.addEventListener("keydown", async function (e) {
+      if (e.key === "Enter") {
+        const command = input.value.trim();
+        if (!command) return;
+
+        // Afficher la commande saisie
+        addLine(`cx@guardian:~$ ${command}`, "line");
+
+        // Envoyer la commande à l'API
+        const response = await interpretCommand(command);
+        if (response) addLine(response, "output");
+
+        // Effacer le champ
+        input.value = "";
+        terminal.scrollTop = terminal.scrollHeight;
+      }
+    });
+
+    function addLine(text, className) {
+      const div = document.createElement("div");
+      div.className = className;
+      div.textContent = text;
+      terminal.appendChild(div);
+    }
+
+    async function interpretCommand(cmd) {
+      if (cmd.toLowerCase() === "clear") {
+        terminal.innerHTML = "";
+        return null;
+      }
+
+      try {
+        const res = await fetch("http://127.0.0.1:8000/shell", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ command: cmd }),
+        });
+
+        const data = await res.json();
+        if (data.output) return data.output;
+        else if (data.error) return `❌ Erreur: ${data.error}`;
+        else return "❌ Réponse inconnue.";
+      } catch (err) {
+        return `❌ Erreur réseau : ${err.message}`;
+      }
+    }
+  </script>
+  <script src="theme-toggle.js"></script>
+</body>
+</html>
+

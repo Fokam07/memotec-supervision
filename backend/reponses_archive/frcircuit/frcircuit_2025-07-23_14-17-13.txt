@@ -1,0 +1,647 @@
+ frcircuit
+   [1.371]   sap = 1   dlci = 371   rowst = 2   prtylvl = 1   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 2   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_NDJ_VOI   lsap = 41   ldlci = 1
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 1729   rxfrm = 0   txoct = 69921   rxoct = 0
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+
+ n
+   [1.374]   sap = 1   dlci = 374   rowst = 2   prtylvl = 2   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 1   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_NDJ_IP   lsap = 41   ldlci = 2
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 2595989   rxfrm = 3589314   txoct = 174091414
+   rxoct = 372685244   txfecn = 0   rxfecn = 0   txbecn = 0
+   rxbecn = 0   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0
+   rxoutdsc = 0   rxcirxcd = 0   fragfails = 0   defragfails = 0
+   dupdsc = 0   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [1.377]   sap = 1   dlci = 377   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 1   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_NDJ_MNT   lsap = 41   ldlci = 3
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 43   rxfrm = 1789   txoct = 3144   rxoct = 79003
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [1.874]   sap = 1   dlci = 874   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 2   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DlaNdjGar_I   lsap = 41   ldlci = 34
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 3   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 0   rxfrm = 0   txoct = 0   rxoct = 0
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [2.903]   sap = 2   dlci = 903   rowst = 2   prtylvl = 1   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 2   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_BATA_VO   lsap = 41   ldlci = 4
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 816338   rxfrm = 813864   txoct = 32936105
+   rxoct = 32824089   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0
+   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [2.904]   sap = 2   dlci = 904   rowst = 2   prtylvl = 2   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 1   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_BATA_IP   lsap = 41   ldlci = 5
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 136355   rxfrm = 136298   txoct = 4640512
+   rxoct = 4639832   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0
+   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [2.907]   sap = 2   dlci = 907   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 1   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_BATA_MN   lsap = 41   ldlci = 6
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 1751   rxfrm = 1730   txoct = 75329
+   rxoct = 74552   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0
+   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [3.370]   sap = 3   dlci = 370   rowst = 2   prtylvl = 1   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 2   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_BZV_VOI   lsap = 41   ldlci = 8
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 2270875   rxfrm = 2268506   txoct = 91322307
+   rxoct = 91190431   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0
+   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0   rxindsc = 1   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 4   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [3.373]   sap = 3   dlci = 373   rowst = 2   prtylvl = 2   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 1   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_BZV_IP   lsap = 41   ldlci = 7
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 4755172   rxfrm = 6957183   txoct = 448225241
+   rxoct = 779119745   txfecn = 0   rxfecn = 0   txbecn = 0
+   rxbecn = 0   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0
+   rxoutdsc = 0   rxcirxcd = 0   fragfails = 0   defragfails = 1270
+   dupdsc = 0   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [3.376]   sap = 3   dlci = 376   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 1   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_BZV_MNT   lsap = 41   ldlci = 9
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 23   rxfrm = 26   txoct = 1641   rxoct = 2141
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [3.821]   sap = 3   dlci = 821   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 2   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DlaBzvNim_M   lsap = 0   ldlci = 0
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 1
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 0   rxfrm = 0   txoct = 0   rxoct = 0
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [3.822]   sap = 3   dlci = 822   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 2   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DlaBzvBgf_M   lsap = 41   ldlci = 25
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 0   rxfrm = 26   txoct = 0   rxoct = 5098
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [3.825]   sap = 3   dlci = 825   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 2   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DlaBzvTnr_M   lsap = 0   ldlci = 0
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 1
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 0   rxfrm = 0   txoct = 0   rxoct = 0
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [3.826]   sap = 3   dlci = 826   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 2   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DlaBzvDex   lsap = 41   ldlci = 27
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 117047   rxfrm = 116521   txoct = 3516532
+   rxoct = 3501750   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0
+   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0   rxindsc = 140
+   rxoutdsc = 0   rxcirxcd = 0   fragfails = 0   defragfails = 0
+   dupdsc = 0   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [3.862]   sap = 3   dlci = 862   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 2   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DlaBzvCoo_M   lsap = 4   ldlci = 105
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 0   rxfrm = 0   txoct = 0   rxoct = 0
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [4.105]   sap = 4   dlci = 105   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 2   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DlaCooBzv_M   lsap = 3   ldlci = 862
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 0   rxfrm = 0   txoct = 0   rxoct = 0
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [4.117]   sap = 4   dlci = 117   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 2   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DlaCooOua_M   lsap = 41   ldlci = 26
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 0   rxfrm = 0   txoct = 0   rxoct = 0
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [4.171]   sap = 4   dlci = 171   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 2   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DlaCooSsg_M   lsap = 7   ldlci = 829
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 2
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 0   rxfrm = 0   txoct = 0   rxoct = 0
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [4.209]   sap = 4   dlci = 209   rowst = 2   prtylvl = 1   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 2   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_COO_VOI   lsap = 0   ldlci = 0
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 1
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 0   rxfrm = 0   txoct = 0   rxoct = 0
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [4.249]   sap = 4   dlci = 249   rowst = 2   prtylvl = 2   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 2   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DlaCooLfw   lsap = 41   ldlci = 12
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 0   rxfrm = 0   txoct = 0   rxoct = 0
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [4.289]   sap = 4   dlci = 289   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 1   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_COO_MNT   lsap = 41   ldlci = 11
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 0   rxfrm = 0   txoct = 0   rxoct = 0
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [4.296]   sap = 4   dlci = 296   rowst = 2   prtylvl = 2   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 1   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_COO_IP   lsap = 41   ldlci = 10
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 137473   rxfrm = 137353   txoct = 4709974
+   rxoct = 4717342   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0
+   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [5.293]   sap = 5   dlci = 293   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 1   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_GARO_MN   lsap = 41   ldlci = 15
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 1278   rxfrm = 1239   txoct = 54998
+   rxoct = 53529   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0
+   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [5.461]   sap = 5   dlci = 461   rowst = 2   prtylvl = 2   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 1   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_GARO_IP   lsap = 41   ldlci = 13
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 5324154   rxfrm = 1200469   txoct = 343476571
+   rxoct = 70289797   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0
+   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [5.462]   sap = 5   dlci = 462   rowst = 2   prtylvl = 1   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 2   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_GARO_VO   lsap = 41   ldlci = 14
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 5567884   rxfrm = 5568129   txoct = 310460362
+   rxoct = 310294696   txfecn = 0   rxfecn = 0   txbecn = 0
+   rxbecn = 0   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0   rxindsc = 7
+   rxoutdsc = 0   rxcirxcd = 0   fragfails = 0   defragfails = 0
+   dupdsc = 0   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [5.873]   sap = 5   dlci = 873   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 2   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DlaGarNdj_I   lsap = 41   ldlci = 35
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 0   rxfrm = 0   txoct = 0   rxoct = 0
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [6.372]   sap = 6   dlci = 372   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 2   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_LBV_VOI   lsap = 41   ldlci = 17
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 717774   rxfrm = 727008   txoct = 28964754
+   rxoct = 29267360   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0
+   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 1   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [6.375]   sap = 6   dlci = 375   rowst = 2   prtylvl = 2   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 1   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_LBV_IP   lsap = 41   ldlci = 16
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 3133691   rxfrm = 6924459   txoct = 249410450
+   rxoct = 542685873   txfecn = 0   rxfecn = 0   txbecn = 0
+   rxbecn = 0   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0
+   rxoutdsc = 1   rxcirxcd = 0   fragfails = 0   defragfails = 8
+   dupdsc = 0   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [6.378]   sap = 6   dlci = 378   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 1   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_LBV_MNT   lsap = 41   ldlci = 18
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 5668   rxfrm = 5695   txoct = 240944
+   rxoct = 243264   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0
+   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [7.402]   sap = 7   dlci = 402   rowst = 2   prtylvl = 1   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 2   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_SSG_VOI   lsap = 41   ldlci = 20
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 1   rtstate = 2
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 0   rxfrm = 0   txoct = 0   rxoct = 0
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [7.405]   sap = 7   dlci = 405   rowst = 2   prtylvl = 2   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 1   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_SSG_IP   lsap = 41   ldlci = 19
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 1   rtstate = 2
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 0   rxfrm = 0   txoct = 0   rxoct = 0
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [7.408]   sap = 7   dlci = 408   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 1   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_SSG_MNT   lsap = 41   ldlci = 21
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 1   rtstate = 2
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 0   rxfrm = 0   txoct = 0   rxoct = 0
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [7.829]   sap = 7   dlci = 829   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 2   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DlaSsgCoo_M   lsap = 4   ldlci = 171
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 1   rtstate = 2
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 0   rxfrm = 0   txoct = 0   rxoct = 0
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [8.294]   sap = 8   dlci = 294   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 1   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_YAOU_MN   lsap = 41   ldlci = 24
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 511   rxfrm = 0   txoct = 22569   rxoct = 0
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [8.535]   sap = 8   dlci = 535   rowst = 2   prtylvl = 2   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 1   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_YAOU_IP   lsap = 41   ldlci = 22
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 14505857   rxfrm = 12617305   txoct = 891693510
+   rxoct = 1854858162   txfecn = 0   rxfecn = 0   txbecn = 0
+   rxbecn = 0   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0
+   rxoutdsc = 0   rxcirxcd = 0   fragfails = 0   defragfails = 22
+   dupdsc = 0   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [8.536]   sap = 8   dlci = 536   rowst = 2   prtylvl = 1   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 2   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_YAOU_VO   lsap = 41   ldlci = 23
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 21693073   rxfrm = 13979355   txoct = 1033125158
+   rxoct = 733642041   txfecn = 0   rxfecn = 0   txbecn = 0
+   rxbecn = 0   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0   rxindsc = 1
+   rxoutdsc = 0   rxcirxcd = 0   fragfails = 0   defragfails = 5
+   dupdsc = 0   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [9.752]   sap = 9   dlci = 752   rowst = 2   prtylvl = 1   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 2   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_LFW_VOI   lsap = 41   ldlci = 30
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 83   rxfrm = 95   txoct = 5812   rxoct = 8032
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [9.758]   sap = 9   dlci = 758   rowst = 2   prtylvl = 2   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 1   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_LFW_IP   lsap = 41   ldlci = 28
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 879217   rxfrm = 927261   txoct = 60450066
+   rxoct = 67802609   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0
+   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 22   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [9.759]   sap = 9   dlci = 759   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 1   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 200   alias = DLCI_DLA_LFW_MNT   lsap = 41   ldlci = 29
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 1606   rxfrm = 1635   txoct = 71385
+   rxoct = 74214   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0
+   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [10.684]   sap = 10   dlci = 684   rowst = 2   prtylvl = 1   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 2   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 240   alias = DLCI_DLA_MGM_VOI   lsap = 41   ldlci = 31
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 0   rxfrm = 0   txoct = 0   rxoct = 0
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [10.685]   sap = 10   dlci = 685   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 1   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 240   alias = DLCI_DLA_MGM_IP   lsap = 41   ldlci = 32
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 3333   rxfrm = 2   txoct = 137534   rxoct = 68
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [10.686]   sap = 10   dlci = 686   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 1   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 3   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 240   alias = DLCI_DLA_MGM_MNT   lsap = 41   ldlci = 33
+   asap = 0   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0
+   express = 2   celalias = undefined   dial = 0   compvce = 1
+   rmask = 0   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 0   rxfrm = 0   txoct = 0   rxoct = 0
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [41.1]   sap = 41   dlci = 1   rowst = 2   prtylvl = 3   bc = 0
+   be = 0   cir = 0   cirmgt = 1   mpe = 1   bhp = 0   blp = 0
+   maxrate = 64000   fragmode = 2   adup = 1   dupdly = 0   rdtmr = 0
+   fragsz = 0   alias = undefined   lsap = 1   ldlci = 371   asap = 0
+   adlci = 0   mcgrpid = 0   mctype = 1   compress = 0   express = 2
+   celalias = undefined   dial = 0   compvce = 1   rmask = 0
+   circtrp1 = 1   circtrp2 = 1   repstate = 2   rtstate = 3
+   altstate = 1   celstate = 1   sapeuse = 0   lcreattm = 0
+   rcreattm = 0   txfrm = 0   rxfrm = 0   txoct = 0   rxoct = 0
+   txfecn = 0   rxfecn = 0   txbecn = 0   rxbecn = 0   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxcirxcd = 0   fragfails = 0   defragfails = 0   dupdsc = 0
+   duplost = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+

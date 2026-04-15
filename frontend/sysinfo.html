@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>CX‑GUARDIAN - SYSINFO</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+  <div id="alert-banner">🚨 Anomalie détectée sur un équipement !</div>
+  <audio id="alert-audio" src="alert.mp3"></audio>
+
+  <nav>
+    <div class="brand">
+      <i class="fa-solid fa-shield-halved"></i>
+      <span class="logo-cx">CX</span><span class="logo-guardian">‑GUARDIAN</span>
+    </div>
+    <div class="right">
+      <a href="shell.html" class="nav-btn"><i class="fa-solid fa-terminal"></i> Shell</a>
+      <a href="equipements.html" class="nav-btn"><i class="fa-solid fa-server"></i> Équipements</a>
+      <a href="documentation.html" target="_blank" class="nav-btn"><i class="fa-solid fa-book"></i> Documentation</a>
+      <button onclick="logout()" class="nav-btn"><i class="fa-solid fa-right-from-bracket"></i> Déconnexion</button>
+      <span id="userTag" class="nav-btn"><i class="fa-solid fa-user"></i></span>
+      <button id="theme-toggle" class="nav-btn"><i class="fa-solid fa-circle-half-stroke"></i> Thème</button>
+    </div>
+  </nav>
+
+  <div class="sidebar">
+    <h3>Commandes Memotec</h3>
+    <a href="sysinfo.html" class="active"><i class="fa-solid fa-microchip"></i> Informations système</a>
+    <a href="module.html"><i class="fa-solid fa-cube"></i> Modules matériels</a>
+    <a href="vchnlstat.html"><i class="fa-solid fa-tower-broadcast"></i> État des interfaces VHF</a>
+    <a href="vchnl.html"><i class="fa-solid fa-sliders"></i> Config. gain VHF</a>
+    <a href="frcircuit.html"><i class="fa-solid fa-route"></i> Circuit Frame Relay</a>
+    <a href="frsap.html"><i class="fa-solid fa-plug"></i> SAP</a>
+    <a href="frpvc.html"><i class="fa-solid fa-network-wired"></i> PVC</a>
+    <a href="bopoprsap.html"><i class="fa-solid fa-circle-nodes"></i> BOP SAP</a>
+    <a href="asyoprsap.html"><i class="fa-solid fa-terminal"></i> ASY SAP</a>
+    <a href="vdspstat.html"><i class="fa-solid fa-wave-square"></i> DSP (Codec Voix)</a>
+    <a href="vhiststat.html"><i class="fa-solid fa-clock-rotate-left"></i> Historique Voix</a>
+    <a href="vrping.html"><i class="fa-solid fa-diagram-project"></i> Ping voix</a>
+
+  </div>
+
+  <main class="main-content">
+    <h2>💻 Informations Système CX950e</h2>
+    <div id="sysinfo-container"><p>Chargement...</p></div>
+  </main>
+
+  <script>
+    const token = localStorage.getItem("access_token");
+    const username = localStorage.getItem("username");
+    if (!token) {
+      window.location.href = "login.html";
+    }
+    document.getElementById("userTag").textContent = username || "Utilisateur";
+
+    async function loadSysinfo() {
+      const container = document.getElementById("sysinfo-container");
+      try {
+        const res = await fetch("http://127.0.0.1:8000/api/dashboard", {
+          headers: { "Authorization": `Bearer ${token}` }
+        });
+
+        if (res.status === 401 || res.status === 403) {
+          localStorage.clear();
+          window.location.href = "login.html";
+        }
+
+        const data = await res.json();
+        const sysinfo = data.sysinfo || {};
+
+        container.innerHTML = `
+          <div class="info-card">
+            <h3>Équipement: ${sysinfo.equipement_name || 'N/A'}</h3>
+            <p>Version: ${sysinfo.application_version || 'N/A'}</p>
+            <p>CPU: ${sysinfo.cpu_frequency || 'N/A'} MHz</p>
+            <p>Mémoire: ${sysinfo.system_memory_mb || 'N/A'} MB</p>
+          </div>`;
+      } catch (err) {
+        container.innerHTML = `<p style="color:red;">Erreur : ${err.message}</p>`;
+      }
+    }
+
+    function logout() {
+      localStorage.clear();
+      window.location.href = "login.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", loadSysinfo);
+  </script>
+</body>
+</html>
+
+

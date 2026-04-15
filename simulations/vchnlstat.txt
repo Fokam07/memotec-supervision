@@ -1,0 +1,8 @@
+Line 3
+state=2
+txgain=1
+rxgain=-3
+pkttx=500
+pktrx=5
+
+

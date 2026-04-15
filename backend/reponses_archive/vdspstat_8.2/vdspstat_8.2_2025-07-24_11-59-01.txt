@@ -1,0 +1,22 @@
+ vdspstat:8.2
+   [8.2]   card = 8   chnl = 2   dsp = 1   state = 2   vchnl = 481
+   dcpwr = 2   ringpwr = 2   dspiotest = 2   cpudpramtest = 2
+   dspmemtest = 2   samplingtest = 2   physit = 3   physimp = 2
+   physemtype = 1   physem24w = 1   hwversion = V1.2.0   softversion = V2.1.69
+   nbbist = 1   crtnbpktvrx = 0   lastnbpktvrx = 2369   totnbpktvrx = 2504198
+   crtnbpktvtx = 0   lastnbpktvtx = 1704   totnbpktvtx = 2324640
+   crtnbpktfaxrx = 0   lastnbpktfaxrx = 0   totnbpktfaxrx = 0
+   crtnbpktfaxtx = 0   lastnbpktfaxtx = 0   totnbpktfaxtx = 0
+   crtnbpktsilrx = 0   lastnbpktsilrx = 0   totnbpktsilrx = 0
+   crtnbpktsiltx = 0   lastnbpktsiltx = 0   totnbpktsiltx = 0
+   crtnbpktv110rx = 0   lastnbpktv110rx = 0   totnbpktv110rx = 0
+   crtnbpktv110tx = 0   lastnbpktv110tx = 0   totnbpktv110tx = 0
+   nbpktabistrxrx = 0   nbpktabissigrx = 0   nbpktabisbadrx = 0
+   nbpktabistrxtx = 0   nbpktabissigtx = 0   nbpktabisbadtx = 0
+   totnbvoicetest = 0   totnbvoiceerror = 0   voiceteststatus = 0
+   clrcmd = 1   crtnbpktmodmrx = 0   lastnbpktmodmrx = 0
+   totnbpktmodmrx = 0   crtnbpktmodmtx = 0   lastnbpktmodmtx = 0
+   totnbpktmodmtx = 0   totnbpktdroprx = 0   totnbpktrepltx = 0
+   crtbwrx = 0   maxbwrx = 0
+
+

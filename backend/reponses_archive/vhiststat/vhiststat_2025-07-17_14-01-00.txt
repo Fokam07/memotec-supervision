@@ -1,0 +1,15 @@
+ vhiststat
+   [8948]   index = 8948   lnkestreqtime = 2285866   lnkestcnftime = 2285867
+   cnctreqtime = 2285867   cnctcnftime = 2285877   discnctreqtime = 2285895
+   discnctcnftime = 2285897   discnctcause = 16   callingnb = 
+   callingsubadd =    validpin =    route = 37552   callednb = 37552
+   calledsubadd =    callorigin = 2   rmtvchnl = 0   lclvchnl = 7
+   type = 1   voiptype = 0   voipcallid = 0
+   voipcallreferencevalue = 0   voipchannelindex = 0
+   voipbandwidthinuse = 0   voipactiveaudiocap = 0
+   voipnbvoicepacketin = 0   voipnbvoicepacketout = 0
+   voipnbfaxpacketin = 0   voipnbfaxpacketout = 0   rmtvcesline = 9
+   rmtvcetslot = 1   lclvcesline = 10   lclvcetslot = 1
+   nbvceactivecalls = 4
+
+

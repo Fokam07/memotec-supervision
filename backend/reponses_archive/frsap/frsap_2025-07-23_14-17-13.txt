@@ -1,0 +1,161 @@
+ frsap
+   [1]   sap = 1   rowst = 2   alias = FR_DLA_NDJ_P11   link = Sync1_NDJ_P11
+   type = 1   addrlen = 2   cmgt = 2   rscalloc = 80   lmgt = 3
+   iftype = 1   t391 = 10   t392 = 15   n391 = 6   n392 = 3   n393 = 4
+   mode = 1   q1 = 0   q2 = 0   q3 = 0   q4 = 0   dial = 0   ftr = 0
+   lmiflavor = 3   simplextxch = 0   simplexrxch = 0   gen = 1
+   gendlci = 16   gensize = 32   genfrm = 1   gendly = 50   biltmr = 1440
+   saptrap1 = 1   fragmode = 1   fragsz = 64   rmask = 0   rdtmr = 0
+   lmstate = 2   clmgt = 3   txfrm = 2597759   rxfrm = 3591100
+   txoct = 174164359   rxoct = 372764093   txlmfrm = 819746
+   rxlmfrm = 818767   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0
+   rxindsc = 0   rxoutdsc = 0   rxinvdsc = 0   rxbstdsc = 8939
+   rxmscdsc = 5741   rxcirxcd = 0   rxshtdsc = 35980   lmflddsc = 0
+   lmseqdsc = 0   lmtm = 979   lmstdsc = 0   lmenqdsc = 0   lmupdsc = 0
+   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+
+ n
+   [2]   sap = 2   rowst = 2   alias = FR_DLA_BATA_P12   link = Sync2_BATA_P12
+   type = 1   addrlen = 2   cmgt = 2   rscalloc = 80   lmgt = 3
+   iftype = 2   t391 = 10   t392 = 15   n391 = 6   n392 = 3   n393 = 4
+   mode = 1   q1 = 0   q2 = 0   q3 = 0   q4 = 0   dial = 0   ftr = 0
+   lmiflavor = 3   simplextxch = 0   simplexrxch = 0   gen = 1
+   gendlci = 16   gensize = 32   genfrm = 1   gendly = 50   biltmr = 1440
+   saptrap1 = 1   fragmode = 1   fragsz = 64   rmask = 0   rdtmr = 0
+   lmstate = 2   clmgt = 3   txfrm = 954443   rxfrm = 951892
+   txoct = 37651912   rxoct = 37538473   txlmfrm = 818472   rxlmfrm = 818472
+   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxinvdsc = 0   rxbstdsc = 3803   rxmscdsc = 7246   rxcirxcd = 0
+   rxshtdsc = 5011   lmflddsc = 0   lmseqdsc = 0   lmtm = 637
+   lmstdsc = 0   lmenqdsc = 0   lmupdsc = 0   q1c = 0   q2c = 0
+   q3c = 0   q4c = 0
+
+ n
+   [3]   sap = 3   rowst = 2   alias = FR_DLA_BZV_P23   link = Sync7_BZV_P23
+   type = 1   addrlen = 2   cmgt = 2   rscalloc = 80   lmgt = 3
+   iftype = 1   t391 = 10   t392 = 15   n391 = 6   n392 = 3   n393 = 4
+   mode = 1   q1 = 0   q2 = 0   q3 = 0   q4 = 0   dial = 0   ftr = 0
+   lmiflavor = 3   simplextxch = 0   simplexrxch = 0   gen = 1
+   gendlci = 16   gensize = 32   genfrm = 1   gendly = 50   biltmr = 1440
+   saptrap1 = 1   fragmode = 1   fragsz = 64   rmask = 0   rdtmr = 0
+   lmstate = 2   clmgt = 3   txfrm = 7143098   rxfrm = 9342228
+   txoct = 543064517   rxoct = 873814630   txlmfrm = 819206
+   rxlmfrm = 815623   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0
+   rxindsc = 141   rxoutdsc = 0   rxinvdsc = 1   rxbstdsc = 47180
+   rxmscdsc = 11526   rxcirxcd = 0   rxshtdsc = 7877   lmflddsc = 0
+   lmseqdsc = 0   lmtm = 3581   lmstdsc = 0   lmenqdsc = 0
+   lmupdsc = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [4]   sap = 4   rowst = 2   alias = FR_DLA_COO_P24   link = Sync8_COO_P24
+   type = 1   addrlen = 2   cmgt = 2   rscalloc = 80   lmgt = 3
+   iftype = 2   t391 = 10   t392 = 15   n391 = 6   n392 = 3   n393 = 4
+   mode = 1   q1 = 0   q2 = 0   q3 = 0   q4 = 0   dial = 0   ftr = 0
+   lmiflavor = 3   simplextxch = 0   simplexrxch = 0   gen = 1
+   gendlci = 16   gensize = 32   genfrm = 1   gendly = 50   biltmr = 1440
+   saptrap1 = 1   fragmode = 1   fragsz = 64   rmask = 0   rdtmr = 0
+   lmstate = 2   clmgt = 3   txfrm = 137472   rxfrm = 137352
+   txoct = 4709940   rxoct = 4717308   txlmfrm = 818695   rxlmfrm = 818695
+   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxinvdsc = 0   rxbstdsc = 389   rxmscdsc = 976   rxcirxcd = 0
+   rxshtdsc = 1072   lmflddsc = 0   lmseqdsc = 0   lmtm = 501
+   lmstdsc = 0   lmenqdsc = 0   lmupdsc = 0   q1c = 0   q2c = 0
+   q3c = 0   q4c = 0
+
+ n
+   [5]   sap = 5   rowst = 2   alias = FR_DLA_GAROU_P14   link = Sync4_GAROU_P14
+   type = 1   addrlen = 2   cmgt = 2   rscalloc = 80   lmgt = 3
+   iftype = 2   t391 = 10   t392 = 15   n391 = 6   n392 = 3   n393 = 4
+   mode = 1   q1 = 0   q2 = 0   q3 = 0   q4 = 0   dial = 0   ftr = 0
+   lmiflavor = 3   simplextxch = 0   simplexrxch = 0   gen = 1
+   gendlci = 16   gensize = 32   genfrm = 1   gendly = 50   biltmr = 1440
+   saptrap1 = 1   fragmode = 1   fragsz = 64   rmask = 0   rdtmr = 0
+   lmstate = 2   clmgt = 3   txfrm = 10893286   rxfrm = 6769816
+   txoct = 653990183   rxoct = 380636850   txlmfrm = 818987
+   rxlmfrm = 818987   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0
+   rxindsc = 7   rxoutdsc = 0   rxinvdsc = 0   rxbstdsc = 953
+   rxmscdsc = 35360   rxcirxcd = 0   rxshtdsc = 62685   lmflddsc = 0
+   lmseqdsc = 0   lmtm = 495   lmstdsc = 0   lmenqdsc = 0   lmupdsc = 0
+   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [6]   sap = 6   rowst = 2   alias = FR_DLA_LBV_P22   link = Sync6_LBV_P22
+   type = 1   addrlen = 2   cmgt = 2   rscalloc = 80   lmgt = 3
+   iftype = 1   t391 = 10   t392 = 15   n391 = 6   n392 = 3   n393 = 4
+   mode = 1   q1 = 0   q2 = 0   q3 = 0   q4 = 0   dial = 0   ftr = 0
+   lmiflavor = 3   simplextxch = 0   simplexrxch = 0   gen = 1
+   gendlci = 16   gensize = 32   genfrm = 1   gendly = 50   biltmr = 1440
+   saptrap1 = 1   fragmode = 1   fragsz = 64   rmask = 0   rdtmr = 0
+   lmstate = 2   clmgt = 3   txfrm = 3857095   rxfrm = 7657057
+   txoct = 278613582   rxoct = 572180187   txlmfrm = 819580
+   rxlmfrm = 819111   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0
+   rxindsc = 0   rxoutdsc = 1   rxinvdsc = 0   rxbstdsc = 4873
+   rxmscdsc = 15106   rxcirxcd = 0   rxshtdsc = 44710   lmflddsc = 189
+   lmseqdsc = 0   lmtm = 655   lmstdsc = 0   lmenqdsc = 0   lmupdsc = 0
+   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [7]   sap = 7   rowst = 2   alias = FR_DLA_SSG_P21   link = Sync5_SSG_P21
+   type = 1   addrlen = 2   cmgt = 2   rscalloc = 80   lmgt = 3
+   iftype = 2   t391 = 10   t392 = 15   n391 = 6   n392 = 3   n393 = 4
+   mode = 1   q1 = 0   q2 = 0   q3 = 0   q4 = 0   dial = 0   ftr = 0
+   lmiflavor = 3   simplextxch = 0   simplexrxch = 0   gen = 1
+   gendlci = 16   gensize = 32   genfrm = 1   gendly = 50   biltmr = 1440
+   saptrap1 = 1   fragmode = 1   fragsz = 64   rmask = 0   rdtmr = 0
+   lmstate = 1   clmgt = 3   txfrm = 0   rxfrm = 0   txoct = 0
+   rxoct = 0   txlmfrm = 0   rxlmfrm = 0   txqdsc = 0   rxcirdsc = 0
+   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0   rxinvdsc = 0
+   rxbstdsc = 0   rxmscdsc = 0   rxcirxcd = 0   rxshtdsc = 0
+   lmflddsc = 0   lmseqdsc = 0   lmtm = 0   lmstdsc = 0   lmenqdsc = 0
+   lmupdsc = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [8]   sap = 8   rowst = 2   alias = FR_DLA_YAOU_P13   link = Sync3_YAOUN_P13
+   type = 1   addrlen = 2   cmgt = 2   rscalloc = 80   lmgt = 3
+   iftype = 2   t391 = 10   t392 = 15   n391 = 6   n392 = 3   n393 = 4
+   mode = 1   q1 = 0   q2 = 0   q3 = 0   q4 = 0   dial = 0   ftr = 0
+   lmiflavor = 3   simplextxch = 0   simplexrxch = 0   gen = 1
+   gendlci = 16   gensize = 32   genfrm = 1   gendly = 50   biltmr = 1440
+   saptrap1 = 1   fragmode = 1   fragsz = 64   rmask = 0   rdtmr = 0
+   lmstate = 2   clmgt = 3   txfrm = 36199378   rxfrm = 26596598
+   txoct = 1924837673   rxoct = 2588496671   txlmfrm = 803841
+   rxlmfrm = 803841   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0
+   rxindsc = 1   rxoutdsc = 0   rxinvdsc = 0   rxbstdsc = 19901
+   rxmscdsc = 41662   rxcirxcd = 0   rxshtdsc = 61473   lmflddsc = 0
+   lmseqdsc = 0   lmtm = 10732   lmstdsc = 0   lmenqdsc = 0
+   lmupdsc = 0   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+ n
+   [9]   sap = 9   rowst = 2   alias = FR_DLA_LFW_P15   link = Sync9_LFW_P15
+   type = 1   addrlen = 2   cmgt = 2   rscalloc = 80   lmgt = 3
+   iftype = 2   t391 = 10   t392 = 15   n391 = 6   n392 = 3   n393 = 4
+   mode = 1   q1 = 0   q2 = 0   q3 = 0   q4 = 0   dial = 0   ftr = 0
+   lmiflavor = 3   simplextxch = 0   simplexrxch = 0   gen = 1
+   gendlci = 16   gensize = 32   genfrm = 1   gendly = 50   biltmr = 1440
+   saptrap1 = 1   fragmode = 1   fragsz = 64   rmask = 0   rdtmr = 0
+   lmstate = 2   clmgt = 3   txfrm = 880902   rxfrm = 928988
+   txoct = 60527023   rxoct = 67884675   txlmfrm = 816985   rxlmfrm = 816985
+   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxinvdsc = 0   rxbstdsc = 23333   rxmscdsc = 49329   rxcirxcd = 0
+   rxshtdsc = 18956   lmflddsc = 0   lmseqdsc = 0   lmtm = 586
+   lmstdsc = 0   lmenqdsc = 0   lmupdsc = 0   q1c = 0   q2c = 0
+   q3c = 0   q4c = 0
+
+ n
+   [10]   sap = 10   rowst = 2   alias = FR_DLA_MGM_P25   link = Sync10_MGM_P25
+   type = 1   addrlen = 2   cmgt = 2   rscalloc = 80   lmgt = 3
+   iftype = 2   t391 = 10   t392 = 15   n391 = 6   n392 = 3   n393 = 4
+   mode = 1   q1 = 0   q2 = 0   q3 = 0   q4 = 0   dial = 0   ftr = 0
+   lmiflavor = 3   simplextxch = 0   simplexrxch = 0   gen = 1
+   gendlci = 16   gensize = 32   genfrm = 1   gendly = 50   biltmr = 1440
+   saptrap1 = 1   fragmode = 1   fragsz = 64   rmask = 0   rdtmr = 0
+   lmstate = 2   clmgt = 3   txfrm = 3333   rxfrm = 2   txoct = 137534
+   rxoct = 68   txlmfrm = 798623   rxlmfrm = 798623   txqdsc = 0
+   rxcirdsc = 0   rxcdsc = 0   rxindsc = 0   rxoutdsc = 0
+   rxinvdsc = 3   rxbstdsc = 51350   rxmscdsc = 13593   rxcirxcd = 0
+   rxshtdsc = 24387   lmflddsc = 0   lmseqdsc = 0   lmtm = 10612
+   lmstdsc = 0   lmenqdsc = 0   lmupdsc = 0   q1c = 0   q2c = 0
+   q3c = 0   q4c = 0
+
+

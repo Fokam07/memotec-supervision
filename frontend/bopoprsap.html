@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>CX‑GUARDIAN - SYSINFO</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Alata&display=swap" rel="stylesheet" />
+  <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+  <div id="alert-banner">🚨 Anomalie détectée sur un équipement !</div>
+  <audio id="alert-audio" src="alert.mp3"></audio>
+
+  <nav>
+    <div class="brand">
+      <i class="fa-solid fa-shield-halved"></i>
+      <span class="logo-cx">CX</span><span class="logo-guardian">‑GUARDIAN</span>
+    </div>
+    <div class="right">
+      <a href="shell.html" class="nav-btn"><i class="fa-solid fa-terminal"></i> Shell</a>
+      <a href="equipements.html" class="nav-btn"><i class="fa-solid fa-server"></i> Équipements</a>
+      <a href="documentation.html" target="_blank" class="nav-btn"><i class="fa-solid fa-book"></i> Documentation</a>
+      <button onclick="logout()" class="nav-btn"><i class="fa-solid fa-right-from-bracket"></i> Déconnexion</button>
+      <span id="userTag" class="nav-btn"><i class="fa-solid fa-user"></i></span>
+      <button id="theme-toggle" class="nav-btn"><i class="fa-solid fa-circle-half-stroke"></i> Thème</button>
+    </div>
+  </nav>
+
+  <div class="sidebar">
+  <h3>Commandes Memotec</h3>
+  <a href="sysinfo.html"><i class="fa-solid fa-microchip"></i> Informations système</a>
+  <a href="module.html" ><i class="fa-solid fa-cube"></i> Modules matériels</a>
+  <a href="vchnlstat.html"><i class="fa-solid fa-tower-broadcast"></i> État des interfaces VHF</a>
+  <a href="vchnl.html"><i class="fa-solid fa-sliders"></i> Config. gain VHF</a>
+  <a href="frcircuit.html"><i class="fa-solid fa-route"></i> Circuit Frame Relay</a>
+  <a href="frsap.html"><i class="fa-solid fa-plug"></i> SAP</a>
+  <a href="frpvc.html"><i class="fa-solid fa-network-wired"></i> PVC</a>
+  <a href="bopoprsap.html" class="active"><i class="fa-solid fa-circle-nodes"></i> BOP SAP</a>
+  <a href="asyoprsap.html"><i class="fa-solid fa-terminal"></i> ASY SAP</a>
+  <a href="vdspstat.html"><i class="fa-solid fa-wave-square"></i> DSP (Codec Voix)</a>
+  <a href="vhiststat.html"><i class="fa-solid fa-clock-rotate-left"></i> Historique Voix</a>
+  <a href="vrping.html"><i class="fa-solid fa-diagram-project"></i> Ping voix</a>
+  <a href="vcnl.html"><i class="fa-solid fa-signal"></i> Statistiques VCNL</a>
+</div>
+
+    <main class="main-content">
+    <h2>🔌 BOPOPSRAP</h2>
+    <div class="grid" id="frsap-container">
+      <p id="loading-message">Chargement des données bopopsrap...</p>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById("userTag").append(localStorage.getItem("username") || "Utilisateur");
+
+    async function loadFrsapData() {
+      const container = document.getElementById("frsap-container");
+      container.innerHTML = '<p id="loading-message">Chargement des données SAP...</p>';
+
+      const accessToken = localStorage.getItem('access_token');
+      if (!accessToken) {
+        container.innerHTML = '<p class="error-message">Vous n\'êtes pas connecté. Veuillez <a href="login.html">vous connecter</a> pour voir les données.</p>';
+        return;
+      }
+
+      try {
+        const res = await fetch("http://127.0.0.1:8000/api/status/bopoprsap", {
+          headers: { 'Authorization': `Bearer ${accessToken}` }
+        });
+
+        if (!res.ok) {
+          if (res.status === 401 || res.status === 403) {
+            container.innerHTML = '<p class="error-message">Session expirée ou accès non autorisé. Veuillez <a href="login.html">vous reconnecter</a>.</p>';
+            localStorage.clear();
+            return;
+          }
+          throw new Error(`Erreur HTTP: ${res.status}`);
+        }
+
+        const data = await res.json();
+        container.innerHTML = '';
+
+        if (data.length === 0) {
+          container.innerHTML = '<p class="info-message">Aucune donnée SAP trouvée.</p>';
+          return;
+        }
+
+        data.forEach(item => {
+          const card = document.createElement('div');
+          let statusClass = '';
+          if (item.etat_calcule === 'OK') statusClass = 'ok';
+          else if (item.etat_calcule === 'ATTENTION') statusClass = 'warn';
+          else if (item.etat_calcule === 'ERREUR') statusClass = 'err';
+          else statusClass = 'unknown';
+
+          card.className = `card ${statusClass}`;
+          const title = item.analyse_json.alias || item.port_identifier;
+          const timestamp = new Date(item.timestamp).toLocaleString();
+
+          card.innerHTML = `
+            <span class="badge">${item.etat_calcule || 'INCONNU'}</span>
+            <i class="fa-solid fa-plug"></i>
+            <div class="card-title">${title}</div>
+            <div class="card-desc">${item.commentaire || 'Aucun commentaire.'}</div>
+            <div class="time">Dernière mise à jour : ${timestamp}</div>
+          `;
+          container.appendChild(card);
+        });
+      } catch (err) {
+        container.innerHTML = `<p class="error-message">Erreur de chargement des données SAP : ${err.message}</p>`;
+        console.error(err);
+      }
+    }
+
+    function logout() {
+      localStorage.clear();
+      location.href = "login.html";
+    }
+
+    document.addEventListener('DOMContentLoaded', loadFrsapData);
+  </script>
+</body>
+</html>

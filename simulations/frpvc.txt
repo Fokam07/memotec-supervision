@@ -1,0 +1,1 @@
+dlci=101 pvcstat=2

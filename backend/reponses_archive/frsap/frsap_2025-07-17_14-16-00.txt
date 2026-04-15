@@ -1,0 +1,17 @@
+ frsap
+   [1]   sap = 1   rowst = 2   alias = FR_DLA_NDJ_P11   link = Sync1_NDJ_P11
+   type = 1   addrlen = 2   cmgt = 2   rscalloc = 80   lmgt = 3
+   iftype = 1   t391 = 10   t392 = 15   n391 = 6   n392 = 3   n393 = 4
+   mode = 1   q1 = 0   q2 = 0   q3 = 0   q4 = 0   dial = 0   ftr = 0
+   lmiflavor = 3   simplextxch = 0   simplexrxch = 0   gen = 1
+   gendlci = 16   gensize = 32   genfrm = 1   gendly = 50   biltmr = 1440
+   saptrap1 = 1   fragmode = 1   fragsz = 64   rmask = 0   rdtmr = 0
+   lmstate = 2   clmgt = 3   txfrm = 2509233   rxfrm = 3497344
+   txoct = 168507263   rxoct = 365931183   txlmfrm = 767899
+   rxlmfrm = 766925   txqdsc = 0   rxcirdsc = 0   rxcdsc = 0
+   rxindsc = 0   rxoutdsc = 0   rxinvdsc = 0   rxbstdsc = 8934
+   rxmscdsc = 5739   rxcirxcd = 0   rxshtdsc = 35949   lmflddsc = 0
+   lmseqdsc = 0   lmtm = 974   lmstdsc = 0   lmenqdsc = 0   lmupdsc = 0
+   q1c = 0   q2c = 0   q3c = 0   q4c = 0
+
+

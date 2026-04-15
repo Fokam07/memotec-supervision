@@ -1,0 +1,251 @@
+ bopoprsap
+   [110]   sap = 110   alias = Sync1_NDJ_P11   protocol = 1
+   clksrc = 2   speed = 32000   duplex = 2   fsize = 2048   encod = 1
+   idle = 1   preamb = 0   dtrtmr = 0   txwin = 2   dmode = 3
+   dprot = 1   v25bispref = 1   fwsize = 0   rmask = 0   jitterbuf = 0
+   lpb = 1   sgnlsmp = 5   dcddtrsmp = 3   ctsrtssmp = 3
+   dsrdrssmp = 3   tmllsmp = 3   rirlsmp = 3   stattmr = 0
+   carractn = 2   gen = 1   genframes = 1   gensize = 128   genhdr = 1
+   bandw = 0   actspeed = 0   codeset = 0   parity = 0   ss7tmr = 1000
+   jfiller =    prttrp = 1   clktrp = 1   prttype = 2   prtiftype = 2
+   prtstate = 1   clkstate = 2   dcdstate = 3   dtrstate = 3
+   rtsstate = 3   ctsstate = 3   dsrstate = 2   drsstate = 3
+   tmstate = 2   llstate = 3   ristate = 2   rlstate = 3
+   v25bisstate = 1   txfrm = 3416639   rxfrm = 4787363   llpbfrm = 0
+   txbps = 0   rxbps = 0   txbpsmax = 0   rxbpsmax = 0   txfps = 0
+   rxfps = 0   txfpsmax = 0   rxfpsmax = 0   txundfrm = 0
+   txctslst = 0   txbaddsc = 0   txrstdsc = 0   txcdsc = 0
+   txwindsc = 0   txlpbdsc = 0   jitterdsc = 0   jitterund = 0
+   rxcrcfrm = 4382   rxabrfrm = 35848   rxnibfrm = 10429   rxlngfrm = 0
+   rxovrfrm = 0   rxcddrop = 0   rxbaddsc = 2   rxbusy = 0
+   clkdrift = 0   prtchg = 1   clkchg = 0   dcdchg = 1   dtrchg = 1
+   rtschg = 1   ctschg = 1   dsrchg = 0   drschg = 0   tmchg = 0
+   llchg = 0   richg = 0   rlchg = 0   prtrsts = 0   generr = 0
+   txoct = 195849158   rxoct = 403154206
+
+
+ n
+   [120]   sap = 120   alias = Sync2_BATA_P12   protocol = 1
+   clksrc = 2   speed = 19200   duplex = 2   fsize = 2048   encod = 1
+   idle = 1   preamb = 0   dtrtmr = 0   txwin = 2   dmode = 3
+   dprot = 1   v25bispref = 1   fwsize = 0   rmask = 0   jitterbuf = 0
+   lpb = 1   sgnlsmp = 5   dcddtrsmp = 3   ctsrtssmp = 3
+   dsrdrssmp = 3   tmllsmp = 3   rirlsmp = 3   stattmr = 0
+   carractn = 2   gen = 1   genframes = 1   gensize = 128   genhdr = 1
+   bandw = 0   actspeed = 0   codeset = 0   parity = 0   ss7tmr = 1000
+   jfiller =    prttrp = 1   clktrp = 1   prttype = 2   prtiftype = 2
+   prtstate = 1   clkstate = 2   dcdstate = 3   dtrstate = 3
+   rtsstate = 3   ctsstate = 3   dsrstate = 2   drsstate = 3
+   tmstate = 2   llstate = 3   ristate = 2   rlstate = 3
+   v25bisstate = 1   txfrm = 1772548   rxfrm = 1786056   llpbfrm = 0
+   txbps = 0   rxbps = 0   txbpsmax = 0   rxbpsmax = 0   txfps = 0
+   rxfps = 0   txfpsmax = 0   rxfpsmax = 0   txundfrm = 0
+   txctslst = 0   txbaddsc = 0   txrstdsc = 0   txcdsc = 0
+   txwindsc = 0   txlpbdsc = 0   jitterdsc = 0   jitterund = 0
+   rxcrcfrm = 4547   rxabrfrm = 4698   rxnibfrm = 6815   rxlngfrm = 0
+   rxovrfrm = 0   rxcddrop = 0   rxbaddsc = 1406   rxbusy = 0
+   clkdrift = 0   prtchg = 83   clkchg = 0   dcdchg = 83   dtrchg = 1
+   rtschg = 1   ctschg = 1   dsrchg = 0   drschg = 0   tmchg = 0
+   llchg = 0   richg = 0   rlchg = 0   prtrsts = 0   generr = 0
+   txoct = 56480346   rxoct = 54664309
+
+ n
+   [130]   sap = 130   alias = Sync3_YAOUN_P13   protocol = 1
+   clksrc = 2   speed = 64000   duplex = 2   fsize = 2048   encod = 1
+   idle = 1   preamb = 0   dtrtmr = 0   txwin = 2   dmode = 3
+   dprot = 1   v25bispref = 1   fwsize = 0   rmask = 0   jitterbuf = 0
+   lpb = 1   sgnlsmp = 5   dcddtrsmp = 3   ctsrtssmp = 3
+   dsrdrssmp = 3   tmllsmp = 3   rirlsmp = 3   stattmr = 0
+   carractn = 2   gen = 1   genframes = 1   gensize = 128   genhdr = 1
+   bandw = 0   actspeed = 0   codeset = 0   parity = 0   ss7tmr = 1000
+   jfiller =    prttrp = 1   clktrp = 1   prttype = 2   prtiftype = 2
+   prtstate = 1   clkstate = 2   dcdstate = 3   dtrstate = 3
+   rtsstate = 3   ctsstate = 3   dsrstate = 2   drsstate = 3
+   tmstate = 2   llstate = 3   ristate = 2   rlstate = 3
+   v25bisstate = 1   txfrm = 36983905   rxfrm = 27573041   llpbfrm = 0
+   txbps = 0   rxbps = 0   txbpsmax = 0   rxbpsmax = 0   txfps = 0
+   rxfps = 0   txfpsmax = 0   rxfpsmax = 0   txundfrm = 0
+   txctslst = 0   txbaddsc = 0   txrstdsc = 1   txcdsc = 0
+   txwindsc = 0   txlpbdsc = 0   jitterdsc = 0   jitterund = 0
+   rxcrcfrm = 17678   rxabrfrm = 45504   rxnibfrm = 59623
+   rxlngfrm = 0   rxovrfrm = 0   rxcddrop = 0   rxbaddsc = 64
+   rxbusy = 0   clkdrift = 0   prtchg = 13   clkchg = 0   dcdchg = 13
+   dtrchg = 1   rtschg = 1   ctschg = 1   dsrchg = 0   drschg = 0
+   tmchg = 0   llchg = 0   richg = 0   rlchg = 0   prtrsts = 0
+   generr = 0   txoct = 2048200893   rxoct = 2681997154
+
+ n
+   [140]   sap = 140   alias = Sync4_GAROU_P14   protocol = 1
+   clksrc = 2   speed = 64000   duplex = 2   fsize = 2048   encod = 1
+   idle = 1   preamb = 0   dtrtmr = 0   txwin = 2   dmode = 3
+   dprot = 1   v25bispref = 1   fwsize = 0   rmask = 0   jitterbuf = 0
+   lpb = 1   sgnlsmp = 5   dcddtrsmp = 3   ctsrtssmp = 3
+   dsrdrssmp = 3   tmllsmp = 3   rirlsmp = 3   stattmr = 0
+   carractn = 2   gen = 1   genframes = 1   gensize = 128   genhdr = 1
+   bandw = 0   actspeed = 0   codeset = 0   parity = 0   ss7tmr = 1000
+   jfiller =    prttrp = 1   clktrp = 1   prttype = 2   prtiftype = 2
+   prtstate = 1   clkstate = 2   dcdstate = 3   dtrstate = 3
+   rtsstate = 3   ctsstate = 3   dsrstate = 2   drsstate = 3
+   tmstate = 2   llstate = 3   ristate = 2   rlstate = 3
+   v25bisstate = 1   txfrm = 11703808   rxfrm = 8733446   llpbfrm = 0
+   txbps = 0   rxbps = 0   txbpsmax = 0   rxbpsmax = 0   txfps = 0
+   rxfps = 0   txfpsmax = 0   rxfpsmax = 0   txundfrm = 0
+   txctslst = 0   txbaddsc = 0   txrstdsc = 0   txcdsc = 0
+   txwindsc = 0   txlpbdsc = 0   jitterdsc = 0   jitterund = 0
+   rxcrcfrm = 22196   rxabrfrm = 62255   rxnibfrm = 14492
+   rxlngfrm = 0   rxovrfrm = 0   rxcddrop = 0   rxbaddsc = 24418
+   rxbusy = 0   clkdrift = 0   prtchg = 51   clkchg = 0   dcdchg = 51
+   dtrchg = 1   rtschg = 1   ctschg = 1   dsrchg = 0   drschg = 0
+   tmchg = 0   llchg = 0   richg = 0   rlchg = 0   prtrsts = 0
+   generr = 0   txoct = 702791548   rxoct = 421600750
+
+ n
+   [150]   sap = 150   alias = Sync9_LFW_P15   protocol = 1
+   clksrc = 2   speed = 19200   duplex = 2   fsize = 2048   encod = 1
+   idle = 1   preamb = 0   dtrtmr = 0   txwin = 2   dmode = 3
+   dprot = 1   v25bispref = 1   fwsize = 0   rmask = 0   jitterbuf = 0
+   lpb = 1   sgnlsmp = 5   dcddtrsmp = 3   ctsrtssmp = 3
+   dsrdrssmp = 3   tmllsmp = 3   rirlsmp = 3   stattmr = 0
+   carractn = 2   gen = 1   genframes = 1   gensize = 128   genhdr = 1
+   bandw = 0   actspeed = 0   codeset = 0   parity = 0   ss7tmr = 1000
+   jfiller =    prttrp = 1   clktrp = 1   prttype = 2   prtiftype = 2
+   prtstate = 1   clkstate = 2   dcdstate = 3   dtrstate = 3
+   rtsstate = 3   ctsstate = 3   dsrstate = 2   drsstate = 3
+   tmstate = 2   llstate = 3   ristate = 2   rlstate = 3
+   v25bisstate = 1   txfrm = 1697232   rxfrm = 1836888   llpbfrm = 0
+   txbps = 0   rxbps = 0   txbpsmax = 0   rxbpsmax = 0   txfps = 0
+   rxfps = 0   txfpsmax = 0   rxfpsmax = 0   txundfrm = 0
+   txctslst = 0   txbaddsc = 0   txrstdsc = 0   txcdsc = 0
+   txwindsc = 0   txlpbdsc = 0   jitterdsc = 0   jitterund = 0
+   rxcrcfrm = 13557   rxabrfrm = 34622   rxnibfrm = 43437
+   rxlngfrm = 0   rxovrfrm = 0   rxcddrop = 0   rxbaddsc = 3004
+   rxbusy = 0   clkdrift = 0   prtchg = 329   clkchg = 0   dcdchg = 329
+   dtrchg = 1   rtschg = 1   ctschg = 1   dsrchg = 0   drschg = 0
+   tmchg = 0   llchg = 0   richg = 0   rlchg = 0   prtrsts = 0
+   generr = 0   txoct = 79078452   rxoct = 87784255
+
+ n
+   [210]   sap = 210   alias = Sync5_SSG_P21   protocol = 1
+   clksrc = 2   speed = 19200   duplex = 2   fsize = 2048   encod = 1
+   idle = 1   preamb = 0   dtrtmr = 0   txwin = 2   dmode = 3
+   dprot = 1   v25bispref = 1   fwsize = 0   rmask = 0   jitterbuf = 0
+   lpb = 1   sgnlsmp = 5   dcddtrsmp = 3   ctsrtssmp = 3
+   dsrdrssmp = 3   tmllsmp = 3   rirlsmp = 3   stattmr = 0
+   carractn = 2   gen = 1   genframes = 1   gensize = 128   genhdr = 1
+   bandw = 0   actspeed = 0   codeset = 0   parity = 0   ss7tmr = 1000
+   jfiller =    prttrp = 1   clktrp = 1   prttype = 2   prtiftype = 2
+   prtstate = 2   clkstate = 2   dcdstate = 2   dtrstate = 3
+   rtsstate = 3   ctsstate = 2   dsrstate = 2   drsstate = 3
+   tmstate = 2   llstate = 3   ristate = 2   rlstate = 3
+   v25bisstate = 1   txfrm = 0   rxfrm = 0   llpbfrm = 0   txbps = 0
+   rxbps = 0   txbpsmax = 0   rxbpsmax = 0   txfps = 0   rxfps = 0
+   txfpsmax = 0   rxfpsmax = 0   txundfrm = 0   txctslst = 0
+   txbaddsc = 0   txrstdsc = 0   txcdsc = 0   txwindsc = 0
+   txlpbdsc = 0   jitterdsc = 0   jitterund = 0   rxcrcfrm = 0
+   rxabrfrm = 0   rxnibfrm = 0   rxlngfrm = 0   rxovrfrm = 0
+   rxcddrop = 0   rxbaddsc = 0   rxbusy = 0   clkdrift = 0   prtchg = 0
+   clkchg = 0   dcdchg = 0   dtrchg = 1   rtschg = 1   ctschg = 0
+   dsrchg = 0   drschg = 0   tmchg = 0   llchg = 0   richg = 0
+   rlchg = 0   prtrsts = 0   generr = 0   txoct = 0   rxoct = 0
+
+ n
+   [220]   sap = 220   alias = Sync6_LBV_P22   protocol = 1
+   clksrc = 2   speed = 32000   duplex = 2   fsize = 2048   encod = 1
+   idle = 1   preamb = 0   dtrtmr = 0   txwin = 2   dmode = 3
+   dprot = 1   v25bispref = 1   fwsize = 0   rmask = 0   jitterbuf = 0
+   lpb = 1   sgnlsmp = 5   dcddtrsmp = 3   ctsrtssmp = 3
+   dsrdrssmp = 3   tmllsmp = 3   rirlsmp = 3   stattmr = 0
+   carractn = 2   gen = 1   genframes = 1   gensize = 128   genhdr = 1
+   bandw = 0   actspeed = 0   codeset = 0   parity = 0   ss7tmr = 1000
+   jfiller =    prttrp = 1   clktrp = 1   prttype = 2   prtiftype = 2
+   prtstate = 1   clkstate = 2   dcdstate = 3   dtrstate = 3
+   rtsstate = 3   ctsstate = 3   dsrstate = 2   drsstate = 3
+   tmstate = 2   llstate = 3   ristate = 2   rlstate = 3
+   v25bisstate = 1   txfrm = 4674024   rxfrm = 8538040   llpbfrm = 0
+   txbps = 0   rxbps = 0   txbpsmax = 0   rxbpsmax = 0   txfps = 0
+   rxfps = 0   txfpsmax = 0   rxfpsmax = 0   txundfrm = 0
+   txctslst = 0   txbaddsc = 0   txrstdsc = 0   txcdsc = 0
+   txwindsc = 0   txlpbdsc = 0   jitterdsc = 0   jitterund = 0
+   rxcrcfrm = 26435   rxabrfrm = 15688   rxnibfrm = 22566
+   rxlngfrm = 0   rxovrfrm = 0   rxcddrop = 0   rxbaddsc = 17
+   rxbusy = 0   clkdrift = 0   prtchg = 7   clkchg = 0   dcdchg = 7
+   dtrchg = 1   rtschg = 1   ctschg = 1   dsrchg = 0   drschg = 0
+   tmchg = 0   llchg = 0   richg = 0   rlchg = 0   prtrsts = 0
+   generr = 0   txoct = 303913489   rxoct = 611298031
+
+ n
+   [230]   sap = 230   alias = Sync7_BZV_P23   protocol = 1
+   clksrc = 2   speed = 32000   duplex = 2   fsize = 2048   encod = 1
+   idle = 1   preamb = 0   dtrtmr = 0   txwin = 2   dmode = 3
+   dprot = 1   v25bispref = 1   fwsize = 0   rmask = 0   jitterbuf = 0
+   lpb = 1   sgnlsmp = 5   dcddtrsmp = 3   ctsrtssmp = 3
+   dsrdrssmp = 3   tmllsmp = 3   rirlsmp = 3   stattmr = 0
+   carractn = 2   gen = 1   genframes = 1   gensize = 128   genhdr = 1
+   bandw = 0   actspeed = 0   codeset = 0   parity = 0   ss7tmr = 1000
+   jfiller =    prttrp = 1   clktrp = 1   prttype = 2   prtiftype = 2
+   prtstate = 1   clkstate = 2   dcdstate = 3   dtrstate = 3
+   rtsstate = 3   ctsstate = 3   dsrstate = 2   drsstate = 3
+   tmstate = 2   llstate = 3   ristate = 2   rlstate = 3
+   v25bisstate = 1   txfrm = 7959361   rxfrm = 13235463   llpbfrm = 0
+   txbps = 0   rxbps = 0   txbpsmax = 0   rxbpsmax = 0   txfps = 0
+   rxfps = 0   txfpsmax = 0   rxfpsmax = 0   txundfrm = 0
+   txctslst = 0   txbaddsc = 0   txrstdsc = 0   txcdsc = 0
+   txwindsc = 0   txlpbdsc = 0   jitterdsc = 0   jitterund = 0
+   rxcrcfrm = 47576   rxabrfrm = 58956   rxnibfrm = 25581
+   rxlngfrm = 0   rxovrfrm = 0   rxcddrop = 0   rxbaddsc = 124
+   rxbusy = 0   clkdrift = 0   prtchg = 11   clkchg = 0   dcdchg = 11
+   dtrchg = 1   rtschg = 1   ctschg = 1   dsrchg = 0   drschg = 0
+   tmchg = 0   llchg = 0   richg = 0   rlchg = 0   prtrsts = 0
+   generr = 0   txoct = 578160947   rxoct = 944587421
+
+ n
+   [240]   sap = 240   alias = Sync8_COO_P24   protocol = 1
+   clksrc = 2   speed = 19200   duplex = 2   fsize = 2048   encod = 1
+   idle = 1   preamb = 0   dtrtmr = 0   txwin = 2   dmode = 3
+   dprot = 1   v25bispref = 1   fwsize = 0   rmask = 0   jitterbuf = 0
+   lpb = 1   sgnlsmp = 5   dcddtrsmp = 3   ctsrtssmp = 3
+   dsrdrssmp = 3   tmllsmp = 3   rirlsmp = 3   stattmr = 0
+   carractn = 2   gen = 1   genframes = 1   gensize = 128   genhdr = 1
+   bandw = 0   actspeed = 0   codeset = 0   parity = 0   ss7tmr = 1000
+   jfiller =    prttrp = 1   clktrp = 1   prttype = 2   prtiftype = 2
+   prtstate = 1   clkstate = 2   dcdstate = 3   dtrstate = 3
+   rtsstate = 3   ctsstate = 3   dsrstate = 2   drsstate = 3
+   tmstate = 2   llstate = 3   ristate = 2   rlstate = 3
+   v25bisstate = 1   txfrm = 955800   rxfrm = 958117   llpbfrm = 0
+   txbps = 0   rxbps = 0   txbpsmax = 0   rxbpsmax = 0   txfps = 0
+   rxfps = 0   txfpsmax = 0   rxfpsmax = 0   txundfrm = 0
+   txctslst = 0   txbaddsc = 0   txrstdsc = 0   txcdsc = 0
+   txwindsc = 0   txlpbdsc = 0   jitterdsc = 0   jitterund = 0
+   rxcrcfrm = 807   rxabrfrm = 672   rxnibfrm = 958   rxlngfrm = 0
+   rxovrfrm = 0   rxcddrop = 0   rxbaddsc = 1   rxbusy = 0
+   clkdrift = 0   prtchg = 9   clkchg = 0   dcdchg = 9   dtrchg = 1
+   rtschg = 1   ctschg = 1   dsrchg = 0   drschg = 0   tmchg = 0
+   llchg = 0   richg = 0   rlchg = 0   prtrsts = 0   generr = 0
+   txoct = 23949272   rxoct = 19071739
+
+ n
+   [250]   sap = 250   alias = Sync10_MGM_P25   protocol = 1
+   clksrc = 2   speed = 19200   duplex = 2   fsize = 2048   encod = 1
+   idle = 1   preamb = 0   dtrtmr = 0   txwin = 2   dmode = 3
+   dprot = 1   v25bispref = 1   fwsize = 0   rmask = 0   jitterbuf = 0
+   lpb = 1   sgnlsmp = 5   dcddtrsmp = 3   ctsrtssmp = 3
+   dsrdrssmp = 3   tmllsmp = 3   rirlsmp = 3   stattmr = 0
+   carractn = 2   gen = 1   genframes = 1   gensize = 128   genhdr = 1
+   bandw = 0   actspeed = 0   codeset = 0   parity = 0   ss7tmr = 1000
+   jfiller =    prttrp = 1   clktrp = 1   prttype = 2   prtiftype = 2
+   prtstate = 1   clkstate = 2   dcdstate = 3   dtrstate = 3
+   rtsstate = 3   ctsstate = 3   dsrstate = 2   drsstate = 3
+   tmstate = 2   llstate = 3   ristate = 2   rlstate = 3
+   v25bisstate = 1   txfrm = 801670   rxfrm = 8867842   llpbfrm = 0
+   txbps = 0   rxbps = 0   txbpsmax = 0   rxbpsmax = 0   txfps = 0
+   rxfps = 0   txfpsmax = 0   rxfpsmax = 0   txundfrm = 0
+   txctslst = 0   txbaddsc = 0   txrstdsc = 0   txcdsc = 0
+   txwindsc = 0   txlpbdsc = 0   jitterdsc = 0   jitterund = 0
+   rxcrcfrm = 1111   rxabrfrm = 50116   rxnibfrm = 22872   rxlngfrm = 0
+   rxovrfrm = 0   rxcddrop = 0   rxbaddsc = 5661   rxbusy = 0
+   clkdrift = 0   prtchg = 8373   clkchg = 0   dcdchg = 8373
+   dtrchg = 1   rtschg = 1   ctschg = 1   dsrchg = 0   drschg = 0
+   tmchg = 0   llchg = 0   richg = 0   rlchg = 0   prtrsts = 0
+   generr = 0   txoct = 25694317   rxoct = 198830482
+
+

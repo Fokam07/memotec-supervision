@@ -1,0 +1,7 @@
+ vrping
+   [0]   dial = 111   nbping = 1   msgap = 80   sethop = 15   home = 222
+   send = 1   dscp = 0   nbrequest = 0   nbreply = 0   formaterr = 0
+   nbvrfwd = 0   nbvrbwd = 0   mslasttrip = 0   lastseqno = 0
+   nbseqerr = 0   msmintrip = 0   msmaxtrip = 0   remvrnode =    remvrsoft = 
+
+

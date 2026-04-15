@@ -1,0 +1,11 @@
+ vchnlstat:8.1
+   [8.1]   sl = 8   chnl = 1   rmtsl = 9   rmtchnl = 1   state = 1
+   dspchnl = 467   lnkestreqtime = 3705712   lnkestcnftime = 3705713
+   cnctreqtime = 3705713   cnctcnftime = 0   discnctreqtime = 3705772
+   discnctcnftime = 3705773   discnctcause = 18   callingnb = 
+   callingsubadd =    validpin =    route = 37452   callednb = 37452
+   calledsubadd =    callorigin = 2   totcncttime = 3173
+   nbincalls = 28   nbincallscnct = 23   nboutcalls = 41
+   nboutcallscnct = 39   clrcmd = 1
+
+

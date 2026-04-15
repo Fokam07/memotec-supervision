@@ -1,0 +1,26 @@
+ bopoprsap:1.4
+   [110]   sap = 110   alias = Sync1_NDJ_P11   protocol = 1
+   clksrc = 2   speed = 32000   duplex = 2   fsize = 2048   encod = 1
+   idle = 1   preamb = 0   dtrtmr = 0   txwin = 2   dmode = 3
+   dprot = 1   v25bispref = 1   fwsize = 0   rmask = 0   jitterbuf = 0
+   lpb = 1   sgnlsmp = 5   dcddtrsmp = 3   ctsrtssmp = 3
+   dsrdrssmp = 3   tmllsmp = 3   rirlsmp = 3   stattmr = 0
+   carractn = 2   gen = 1   genframes = 1   gensize = 128   genhdr = 1
+   bandw = 0   actspeed = 0   codeset = 0   parity = 0   ss7tmr = 1000
+   jfiller =    prttrp = 1   clktrp = 1   prttype = 2   prtiftype = 2
+   prtstate = 1   clkstate = 2   dcdstate = 3   dtrstate = 3
+   rtsstate = 3   ctsstate = 3   dsrstate = 2   drsstate = 3
+   tmstate = 2   llstate = 3   ristate = 2   rlstate = 3
+   v25bisstate = 1   txfrm = 3438087   rxfrm = 4809734   llpbfrm = 0
+   txbps = 0   rxbps = 0   txbpsmax = 0   rxbpsmax = 0   txfps = 0
+   rxfps = 0   txfpsmax = 0   rxfpsmax = 0   txundfrm = 0
+   txctslst = 0   txbaddsc = 0   txrstdsc = 0   txcdsc = 0
+   txwindsc = 0   txlpbdsc = 0   jitterdsc = 0   jitterund = 0
+   rxcrcfrm = 4382   rxabrfrm = 35848   rxnibfrm = 10429   rxlngfrm = 0
+   rxovrfrm = 0   rxcddrop = 0   rxbaddsc = 2   rxbusy = 0
+   clkdrift = 0   prtchg = 1   clkchg = 0   dcdchg = 1   dtrchg = 1
+   rtschg = 1   ctschg = 1   dsrchg = 0   drschg = 0   tmchg = 0
+   llchg = 0   richg = 0   rlchg = 0   prtrsts = 0   generr = 0
+   txoct = 196829309   rxoct = 404380304
+
+

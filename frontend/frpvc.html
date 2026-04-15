@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>CX‑GUARDIAN - SYSINFO</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Alata&display=swap" rel="stylesheet" />
+  <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+  <div id="alert-banner">🚨 Anomalie détectée sur un équipement !</div>
+  <audio id="alert-audio" src="alert.mp3"></audio>
+
+  <nav>
+    <div class="brand">
+      <i class="fa-solid fa-shield-halved"></i>
+      <span class="logo-cx">CX</span><span class="logo-guardian">‑GUARDIAN</span>
+    </div>
+    <div class="right">
+      <a href="shell.html" class="nav-btn"><i class="fa-solid fa-terminal"></i> Shell</a>
+      <a href="equipements.html" class="nav-btn"><i class="fa-solid fa-server"></i> Équipements</a>
+      <a href="documentation.html" target="_blank" class="nav-btn"><i class="fa-solid fa-book"></i> Documentation</a>
+      <button onclick="logout()" class="nav-btn"><i class="fa-solid fa-right-from-bracket"></i> Déconnexion</button>
+      <span id="userTag" class="nav-btn"><i class="fa-solid fa-user"></i></span>
+      <button id="theme-toggle" class="nav-btn"><i class="fa-solid fa-circle-half-stroke"></i> Thème</button>
+    </div>
+  </nav>
+
+  <div class="sidebar">
+  <h3>Commandes Memotec</h3>
+  <a href="sysinfo.html" ><i class="fa-solid fa-microchip"></i> Informations système</a>
+  <a href="module.html"><i class="fa-solid fa-cube"></i> Modules matériels</a>
+  <a href="vchnlstat.html"><i class="fa-solid fa-tower-broadcast"></i> État des interfaces VHF</a>
+  <a href="vchnl.html"><i class="fa-solid fa-sliders"></i> Config. gain VHF</a>
+  <a href="frcircuit.html"><i class="fa-solid fa-route"></i> Circuit Frame Relay</a>
+  <a href="frsap.html"><i class="fa-solid fa-plug"></i> SAP</a>
+  <a href="frpvc.html" class="active"><i class="fa-solid fa-network-wired"></i> PVC</a>
+  <a href="bopoprsap.html"><i class="fa-solid fa-circle-nodes"></i> BOP SAP</a>
+  <a href="asyoprsap.html"><i class="fa-solid fa-terminal"></i> ASY SAP</a>
+  <a href="vdspstat.html"><i class="fa-solid fa-wave-square"></i> DSP (Codec Voix)</a>
+  <a href="vhiststat.html"><i class="fa-solid fa-clock-rotate-left"></i> Historique Voix</a>
+  <a href="vrping.html"><i class="fa-solid fa-diagram-project"></i> Ping voix</a>
+  <a href="vcnl.html"><i class="fa-solid fa-signal"></i> Statistiques VCNL</a>
+</div>
+
+    <main class="main-content">
+    <h2>📡 Statut PVC</h2>
+    <div id="pvc-container" class="grid">
+      <p id="loading-message">Chargement des données PVC...</p>
+    </div>
+  </main>
+<script>
+  const token = localStorage.getItem('access_token');
+  const container = document.getElementById('pvc-container');
+
+  async function loadPVCData() {
+    if (!token) {
+      container.innerHTML = '<p class="error-message">Vous n\'êtes pas connecté.</p>';
+      return;
+    }
+    container.innerHTML = '<p id="loading-message">Chargement des données PVC...</p>';
+
+    try {
+      const res = await fetch('http://127.0.0.1:8000/api/status/frpvc', {
+        headers: { 'Authorization': `Bearer ${token}` }
+      });
+      if (!res.ok) {
+        container.innerHTML = '<p class="error-message">Erreur lors du chargement des données.</p>';
+        if (res.status === 401 || res.status === 403) {
+          localStorage.clear();
+          location.href = 'login.html';
+        }
+        return;
+      }
+      const data = await res.json();
+      container.innerHTML = '';
+      if (data.length === 0) {
+        container.innerHTML = '<p>Aucune donnée trouvée.</p>';
+        return;
+      }
+
+      data.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'card ' + (item.etat_calcule === 'OK' ? 'ok' : item.etat_calcule === 'ATTENTION' ? 'warn' : 'err');
+
+        card.innerHTML = `
+          <span class="badge">${item.etat_calcule}</span>
+          <div class="card-title">${item.port_identifier}</div>
+          <div class="card-desc">${item.commentaire || 'Pas de commentaire'}</div>
+          <div class="time">${new Date(item.timestamp).toLocaleString()}</div>
+        `;
+        container.appendChild(card);
+      });
+
+    } catch (err) {
+      container.innerHTML = `<p class="error-message">Erreur: ${err.message}</p>`;
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', loadPVCData);
+</script>
+</body>
+</html>

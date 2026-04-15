@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Documentation - CX‑GUARDIAN</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Alata&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bleu: #1e3a8a;
+      --grisBg: #1e293b;
+      --bg: #0f172a;
+      --texte: #f8fafc;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Poppins", sans-serif;
+      background: var(--bg);
+      color: var(--texte);
+      padding: 2rem;
+      line-height: 1.7;
+    }
+    h1, h2, h3 { color: #93c5fd; margin-bottom: 0.6rem; }
+    h1 { font-size: 2rem; margin-top: 1rem; }
+    h2 { font-size: 1.5rem; margin-top: 1.5rem; }
+    h3 { font-size: 1.2rem; margin-top: 1rem; }
+    p, ul { margin-bottom: 1rem; }
+    ul { padding-left: 1.2rem; }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      background: var(--grisBg);
+      padding: 2rem;
+      border-radius: 1rem;
+      box-shadow: 0 0 12px rgba(0,0,0,0.3);
+    }
+    .logo {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: .6rem;
+    }
+    .logo-cx {
+      font-family: 'Algerian', 'Alata', serif;
+      color: #000;
+    }
+    .logo-guardian {
+      font-family: 'Times New Roman', serif;
+      color: #f8fafc;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <i class="fa-solid fa-shield-halved"></i>
+      <span class="logo-cx">CX</span><span class="logo-guardian">-GUARDIAN</span>
+    </div>
+
+    <h1>📖 Documentation Technique</h1>
+    <h2>1. Présentation</h2>
+    <p>Application web de surveillance des équipements réseau en temps réel. Elle offre un tableau de bord, une interface admin, une vue shell, et un suivi automatisé des états.</p>
+
+    <h2>2. Technologies</h2>
+    <ul>
+      <li>Frontend : HTML, CSS, JavaScript</li>
+      <li>Backend : FastAPI (Python)</li>
+      <li>Base de données : MySQL</li>
+      <li>Bibliothèques : Font Awesome, Chart.js</li>
+    </ul>
+
+    <h2>3. Pages</h2>
+    <ul>
+      <li><strong>index.html</strong> : tableau de bord</li>
+      <li><strong>admin.html</strong> : interface admin</li>
+      <li><strong>shell.html</strong> : terminal</li>
+      <li><strong>equipements.html</strong> : vue liste équipements</li>
+    </ul>
+
+    <h2>4. Fonctionnalités</h2>
+    <ul>
+      <li>Analyse automatique des équipements</li>
+      <li>Affichage d’état : OK, Attention, Hors Service</li>
+      <li>Relance manuelle</li>
+      <li>Alertes audio/visuelles</li>
+      <li>Statistiques admin + logs</li>
+      <li>Shell pour exécution directe</li>
+    </ul>
+
+    <h2>5. API attendue</h2>
+    <ul>
+      <li><code>GET /etat</code> : liste des équipements</li>
+      <li><code>POST /simulate</code> : relancer</li>
+      <li><code>GET /dashboard</code> : stats</li>
+      <li><code>GET /simulation-history</code></li>
+      <li><code>GET /equipements</code></li>
+    </ul>
+
+    <h2>6. Interface utilisateur</h2>
+    <ul>
+      <li>Thème sombre</li>
+      <li>Police : Poppins + Algerian (CX), Times (GUARDIAN)</li>
+      <li>Couleurs dominantes : bleu foncé et gris nuit</li>
+      <li>Cartes responsives avec animations</li>
+    </ul>
+
+    <h2>7. Évolutions possibles</h2>
+    <ul>
+      <li>Filtres sur les équipements</li>
+      <li>Export PDF/CSV</li>
+      <li>Notifications push</li>
+      <li>Mode compact mobile</li>
+    </ul>
+  </div>
+  <script src="theme-toggle.js"></script>
+</body>
+</html>
